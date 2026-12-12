@@ -1,0 +1,98 @@
+# Nousoma website
+# Built with Jekyll for GitHub Pages. See README.md for local preview and deployment.
+
+title: Nousoma
+tagline: Body & mind coach and app blocker for iPhone
+description: >-
+  Nousoma is a body and mind coach for iPhone that locks distracting apps until
+  you do a short task: squats or push-ups counted by your camera, mental math,
+  a chess puzzle or a few slow breaths. Train first, then earn your scroll. No account, and your camera video never leaves your phone.
+lang: en
+
+# The final address. Placeholder until the domain is bought: change it here and in CNAME.
+# - Project site:  url: "https://<user>.github.io"  baseurl: "/<repo-name>"
+# - Custom domain: url: "https://nousoma.app"       baseurl: ""
+url: "https://nousoma.app"
+baseurl: ""
+
+# The App Store listing. Leave empty until the app is live: buttons then read
+# "Coming soon to the App Store" and link nowhere.
+app_store_url: ""
+# The numeric App Store ID (from the App Store URL, without "id"). Safari on iPhone
+# uses it to show Apple's Smart App Banner at the top of every page.
+app_store_id: ""
+# Shown in the footer and on the privacy, terms and feedback pages. Empty hides it.
+contact_email: ""
+
+author:
+  name: Nousoma
+  type: Organization
+  url: "https://nousoma.app/"
+logo: /assets/images/app-icon.png
+social:
+  name: Nousoma
+  links: []
+
+app:
+  name: Nousoma
+  platform: iPhone
+  os_requirement: iOS 26 or later
+  category: Health & Fitness
+  # Free download with a 7-day free trial, then a one-off Lifetime purchase. No subscription.
+  price: "0"
+  trial_days: 7
+  lifetime_price: "14.99"
+  lifetime_currency: GBP
+  lifetime_display: "£14.99"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+permalink: /blog/:year/:month/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-paginate
+
+# Blog list: 6 posts per page. Page 1 is /blog/, then /blog/page/2/ and so on.
+paginate: 6
+paginate_path: "/blog/page/:num/"
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: page
+  # Default social preview image for every page and post (jekyll-seo-tag).
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/og-image.png
+        width: 1200
+        height: 630
+        alt: "Nousoma: train first, then earn your scroll. A body and mind coach for iPhone."
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - .bundle
+  - .bundle-docker
+  - .jekyll-cache
+  - .claude

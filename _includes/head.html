@@ -1,0 +1,31 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+{%- comment -%}
+  GitHub Pages can't send security headers, so the policy is set here instead.
+  The site loads nothing from other origins and runs no JavaScript. The JSON-LD
+  blocks are data, not scripts, so default-src 'none' doesn't affect them.
+  connect-src 'self' only lets audit tools such as Lighthouse fetch robots.txt.
+  Styles live in assets/css/main.css: no inline style attributes or <style> blocks.
+{%- endcomment %}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+{%- if site.app_store_id and site.app_store_id != "" %}
+<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">
+{%- endif %}
+<meta name="theme-color" content="#F6F6F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">
+{% seo %}
+{%- if page.robots %}
+<meta name="robots" content="{{ page.robots }}">
+{%- else %}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+{%- endif %}
+<link rel="preload" href="{{ '/assets/fonts/Figtree.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+{% feed_meta %}
+<link rel="alternate" type="text/plain" title="Summary for language models" href="{{ '/llms.txt' | relative_url }}">
+{% include structured-data.html %}

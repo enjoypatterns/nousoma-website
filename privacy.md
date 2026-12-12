@@ -1,0 +1,52 @@
+---
+title: Privacy policy
+eyebrow: Privacy
+description: >-
+  How Nousoma handles your data: no account, ads, tracking or server. The camera counts reps on the device and records nothing. Usage data is anonymous.
+lead: >-
+  Nousoma is built to work without collecting anything about you. The only
+  thing we receive is anonymous usage data, and you can turn that off.
+permalink: /privacy/
+last_modified_at: 2026-12-12
+---
+
+## What stays on your iPhone
+
+- **Your progress, schedules, routines, flashcards and journal** are stored on your device.
+- **Camera:** used only to count reps. Video is processed live in memory and discarded straight away. Nothing is recorded, saved or uploaded.
+- **Screen Time:** the apps you choose to lock are represented by opaque tokens that never leave your device.
+- **Apple Health:** if you turn it on, Nousoma saves workouts, mindful minutes and mood check-ins, and reads steps and sleep. Health data never leaves your device and is never used for advertising.
+- **On-device AI:** journal follow-up questions, weekly summaries and *Explain it back* use Apple's on-device model where available. Your text is not sent anywhere.
+- **Alarm sounds you add** are cut and stored in the app on your device.
+
+## Optional iCloud sync
+
+If you turn on sync, your data is stored in your own private iCloud database, which only you can access. The journal is left out unless you choose to include it.
+
+## Anonymous usage data
+
+To learn which features are useful, Nousoma sends anonymous usage events to [Aptabase](https://aptabase.com), a privacy-first analytics service hosted in the EU. For example: a task was finished (which kind, and whether the camera verified it), a setup step was skipped, the purchase screen was shown. Each event also carries your iOS and app version, device model and language. Aptabase works out your country from the connection but does not store your IP address.
+
+No account, name, email or advertising ID is collected, and there is no ID that follows you across days or apps. Nousoma never sends anything you write (journal, flashcards), your health data, or which apps you lock.
+
+You can turn this off at any time in **Settings › Privacy › Share anonymous usage data**.
+
+## No accounts, tracking or ads
+
+There is no account, no advertising SDK, no tracking and no Nousoma server. Nousoma doesn't ask for App Tracking Transparency permission because it doesn't track you.
+
+## Purchases and Game Center
+
+Purchases are handled by Apple; we never see your payment details. If you use Game Center, Apple hosts your scores and achievements under Apple's privacy policy.
+
+## Your controls
+
+**Settings › Your data** lets you export everything as a JSON file or delete everything. Deleting the app removes the data on your device; data in your own iCloud can be removed in your iPhone's iCloud settings.
+
+## This website
+
+This website sets no cookies and runs no analytics or third-party scripts. It's hosted on GitHub Pages, which, like any web host, may keep standard server logs.
+
+## Changes and contact
+
+If this policy changes, we'll update this page and the date at the top. Questions: {% include contact.html %}.

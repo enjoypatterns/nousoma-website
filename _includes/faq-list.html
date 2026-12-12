@@ -1,0 +1,15 @@
+{%- comment -%}
+  Renders page.faq (a list of { q, a }) as <details>. The same list feeds the FAQPage
+  structured data in structured-data.html, so the visible answers and the schema match.
+{%- endcomment -%}
+{%- if page.faq %}
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">{{ include.heading | default: "Questions" }}</h2>
+  {%- for item in page.faq %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    <div>{{ item.a | markdownify }}</div>
+  </details>
+  {%- endfor %}
+</section>
+{%- endif %}

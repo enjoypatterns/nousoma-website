@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="wrap prose post">
+  <header class="page-header">
+    <p class="eyebrow"><a href="{{ '/blog/' | relative_url }}">Blog</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta muted">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+      {%- if page.last_modified_at %} &middot; updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}
+      {%- assign words = content | strip_html | number_of_words %}
+      &middot; {{ words | divided_by: 200 | plus: 1 }} min read
+    </p>
+    {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </header>
+  <div>
+    {{ content }}
+  </div>
+  {% include app-card.html %}
+  <footer class="post-footer">
+    {%- if page.tags.size > 0 %}
+    <p class="tags">{% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</p>
+    {%- endif %}
+    <nav class="post-nav" aria-label="More posts">
+      {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+      {%- if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+    </nav>
+  </footer>
+</article>

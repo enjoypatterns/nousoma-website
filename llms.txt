@@ -1,0 +1,50 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description | strip }}
+
+Nousoma is an iPhone app ({{ site.app.os_requirement }}), a body and mind coach and app blocker. The name joins the Greek words nous (mind) and soma (body). It gives short daily tasks for the body, the mind and calm, and can lock distracting apps with Apple's Screen Time until one is done ("Train first, then earn your scroll"). It makes no health claims: it helps people build better habits.
+
+Key facts:
+
+- Platform: iPhone, {{ site.app.os_requirement }}, with an Apple Watch companion app and widgets. Category: Health & Fitness (also Productivity).
+- App locks (Screen Time, individual authorisation, for your own apps): any number of locks, each all day or for set hours, with its own daily free time shared by its apps. Rule per lock: "Unlock with a task" (one body task, one mind task or a routine opens the apps for a chosen length; emergency unlock always available at the cost of a streak freeze or the streak) or "Fully locked" (no unlocks once free time is used, until the next day or the end of the hours).
+- Body (camera-counted with Apple Vision body pose, on the device; video never recorded, saved or uploaded): push-ups, squats, lunges, jumping jacks, high knees; plank and wall sit timed. Also stretch routine, interval timer (Tabata, EMOM, custom), steps, and "Answer with squats".
+- Mind: read and quiz (short articles adapted from Wikipedia, CC BY-SA 4.0; five questions, four to pass), adaptive mental math (five levels), memory sequence, Stroop, Schulte table, chess puzzles (about 2,000 from the Lichess database, CC0), FSRS-5 flashcards with Anki .apkg import, Explain it back (Apple's on-device model).
+- Calm: breathing (resonance, cyclic sighing, box, 4-7-8, each with its evidence), Pomodoro focus timer that can lock apps (Live Activity), journal with on-device follow-up questions and mood check-ins saved to Apple Health.
+- Routines, reminders, and wake-up alarms (AlarmKit) that ring again until the routine is started.
+- Progress: Soma (body) and Nous (mind) daily meters, XP, levels, streaks with freezes, Game Center achievements and leaderboards, weekly recap.
+- Privacy: no account, no ads, no tracking, no Nousoma server. Optional sync through the user's own private iCloud database. Anonymous usage events via Aptabase (EU), can be turned off; never includes writing, health data or locked apps.
+- Price: free download with a {{ site.app.trial_days }}-day free trial; then Lifetime, a one-off purchase ({{ site.app.lifetime_display }} in the UK), with Family Sharing. No subscription. After the trial the app is view-only and locks pause.
+{%- if site.app_store_url != "" %}
+- Availability: [App Store]({{ site.app_store_url }}).
+{%- else %}
+- Availability: coming soon to the App Store.
+{%- endif %}
+
+## Pages
+
+- [Home]({{ '/' | absolute_url }}): overview of the app
+- [Features]({{ '/features/' | absolute_url }}): everything the app does
+- [App blocker]({{ '/app-blocker/' | absolute_url }}): how app locks work
+- [Camera rep counter]({{ '/camera-rep-counter/' | absolute_url }}): exercises counted by the camera
+- [Brain training]({{ '/brain-training/' | absolute_url }}): reads, quizzes, games, chess and flashcards
+- [Breathing and focus]({{ '/breathing-and-focus/' | absolute_url }}): breathing patterns and evidence, focus timer, journal
+- [Pricing]({{ '/pricing/' | absolute_url }}): free trial and Lifetime
+- [FAQ]({{ '/faq/' | absolute_url }}): common questions
+- [Privacy policy]({{ '/privacy/' | absolute_url }})
+- [Terms of use]({{ '/terms/' | absolute_url }})
+
+## Blog
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | strip_newlines | strip }}
+{% endfor %}
+## Optional
+
+- [Full text for language models]({{ '/llms-full.txt' | absolute_url }})
+- [RSS feed]({{ '/feed.xml' | absolute_url }})

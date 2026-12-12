@@ -1,0 +1,95 @@
+---
+layout: default
+title: Blog
+description: >-
+  Articles from Nousoma on habits, screen time, short workouts, brain training,
+  breathing and how the app is built.
+---
+{%- comment -%}
+  Paginated by jekyll-paginate (see paginate in _config.yml). No permalink here:
+  the paginator needs this file to live at blog/index.html.
+  Previews use the post's page image (the .webp next to its -social.jpg), and
+  only for images in /assets/blog/, so posts without their own illustration,
+  which inherit the site-wide default, show text only.
+{%- endcomment -%}
+<div class="wrap page">
+  <header class="page-header">
+    <p class="eyebrow">Blog</p>
+    <h1>Notes on habits, movement and focus</h1>
+    <p class="lead">Practical, evidence-minded notes on screen time, short workouts, learning and calm, and how Nousoma works.</p>
+  </header>
+  <ul class="post-list">
+    {%- for post in paginator.posts %}
+    {%- assign thumb = nil -%}
+    {%- if post.image.path and post.image.path contains '/assets/blog/' -%}
+      {%- assign webp = post.image.path | replace: '-social.jpg', '.webp' -%}
+      {%- assign webp_file = site.static_files | where: "path", webp | first -%}
+      {%- if webp_file -%}{%- assign thumb = webp -%}{%- else -%}{%- assign thumb = post.image.path -%}{%- endif -%}
+    {%- endif %}
+    <li>
+      <a class="card{% if thumb %} has-thumb{% endif %}" href="{{ post.url | relative_url }}">
+        {%- if thumb %}
+        <img class="post-thumb" src="{{ thumb | relative_url }}" width="480" height="270" alt="" loading="{% if forloop.index > 2 %}lazy{% else %}eager{% endif %}" decoding="async">
+        {%- endif %}
+        <div>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+          <h2>{{ post.title }}</h2>
+          <p class="muted">{{ post.description }}</p>
+        </div>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- if paginator.total_pages > 1 %}
+  <nav class="pagination" aria-label="Blog pages">
+    {%- if paginator.previous_page %}
+    <a href="{{ paginator.previous_page_path | relative_url }}" rel="prev">&larr; Newer posts</a>
+    {%- else %}
+    <span class="disabled">&larr; Newer posts</span>
+    {%- endif %}
+    {%- comment -%}
+      Page numbers: all of them up to 10 pages. Beyond that, the first, the last
+      and two either side of the current page, with an ellipsis for each gap.
+    {%- endcomment -%}
+    {%- assign current = paginator.page -%}
+    {%- assign total = paginator.total_pages -%}
+    {%- assign window_start = current | minus: 2 -%}
+    {%- assign window_end = current | plus: 2 -%}
+    {%- assign gap_shown = false %}
+    <ol class="page-numbers">
+      {%- for i in (1..total) -%}
+        {%- assign show = false -%}
+        {%- if total <= 10 or i == 1 or i == total -%}
+          {%- assign show = true -%}
+        {%- elsif i >= window_start and i <= window_end -%}
+          {%- assign show = true -%}
+        {%- endif -%}
+        {%- if show -%}
+          {%- assign gap_shown = false -%}
+          {%- if i == 1 -%}
+            {%- assign page_href = '/blog/' -%}
+          {%- else -%}
+            {%- assign page_href = site.paginate_path | replace: ':num', i -%}
+          {%- endif %}
+      <li>
+        {%- if i == current -%}
+        <span class="current" aria-current="page"><span class="visually-hidden">Page </span>{{ i }}</span>
+        {%- else -%}
+        <a href="{{ page_href | relative_url }}"><span class="visually-hidden">Page </span>{{ i }}</a>
+        {%- endif -%}
+      </li>
+        {%- elsif gap_shown == false -%}
+          {%- assign gap_shown = true %}
+      <li class="gap" aria-hidden="true">&hellip;</li>
+        {%- endif -%}
+      {%- endfor %}
+    </ol>
+    {%- if paginator.next_page %}
+    <a href="{{ paginator.next_page_path | relative_url }}" rel="next">Older posts &rarr;</a>
+    {%- else %}
+    <span class="disabled">Older posts &rarr;</span>
+    {%- endif %}
+  </nav>
+  {%- endif %}
+  <p class="muted small list-note">Subscribe with <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
+</div>

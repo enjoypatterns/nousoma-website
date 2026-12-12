@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{%- comment -%}
+  Landing pages for one search intent each (app blocker, rep counter, brain training, calm).
+  Front matter: title (the <title>), heading (the h1), eyebrow, lead, tint (peach, lavender,
+  mist or butter), and optionally faq. The body is Markdown/HTML in .prose.
+{%- endcomment -%}
+<div class="landing">
+  <header class="landing-hero tint-{{ page.tint | default: 'lavender' }}">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ page.crumb | default: page.title }}</span></nav>
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1>{{ page.heading | default: page.title }}</h1>
+      {%- if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+      <div class="actions">
+        {% include app-store-button.html %}
+        <a class="button button-secondary" href="{{ '/features/' | relative_url }}">All features</a>
+      </div>
+    </div>
+  </header>
+  <article class="wrap prose page landing-body">
+    {{ content }}
+    {% include faq-list.html %}
+    {% include app-card.html %}
+    <nav class="related" aria-label="More about {{ site.title }}">
+      <p class="eyebrow">Keep exploring</p>
+      <ul class="related-list">
+        {%- assign rel = "App locks that ask for a task:/app-blocker/,Reps counted by your camera:/camera-rep-counter/,Brain training in short sessions:/brain-training/,Breathing, focus and journal:/breathing-and-focus/" | split: "," -%}
+        {%- for item in rel -%}
+          {%- assign parts = item | split: ":" -%}
+          {%- unless page.url == parts[1] %}
+        <li><a href="{{ parts[1] | relative_url }}">{{ parts[0] }} &rarr;</a></li>
+          {%- endunless -%}
+        {%- endfor %}
+      </ul>
+    </nav>
+  </article>
+</div>

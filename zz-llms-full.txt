@@ -1,0 +1,51 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+{%- comment -%}
+  The full text of the main pages and the FAQ, for language models. Built from the same
+  sources as the pages, so it can't drift from them.
+  The file is named zz-… so Jekyll renders it after the pages it reads: a page that hasn't
+  been rendered yet would show its raw Liquid. Its URL is still /llms-full.txt.
+{%- endcomment -%}
+# {{ site.title }}: full text
+
+> {{ site.description | strip }}
+
+{%- assign paths = "/features/,/app-blocker/,/camera-rep-counter/,/brain-training/,/breathing-and-focus/,/pricing/,/privacy/" | split: "," %}
+{%- for path in paths %}
+{%- assign p = site.pages | where: "url", path | first %}
+
+---
+
+# {{ p.title }}
+
+URL: {{ p.url | absolute_url }}
+
+{{ p.description | strip }}
+
+{%- assign lines = p.content | strip_html | replace: "&rarr;", "→" | replace: "&amp;", "&" | split: "
+" %}
+{%- for line in lines %}{% assign t = line | strip %}{% if t != "" %}
+{{ t }}{% endif %}{% endfor %}
+{%- if p.faq %}
+
+## Questions
+{% for item in p.faq %}
+Q: {{ item.q }}
+A: {{ item.a | markdownify | strip_html | strip }}
+{% endfor %}
+{%- endif %}
+{%- endfor %}
+
+---
+
+# Frequently asked questions
+
+URL: {{ '/faq/' | absolute_url }}
+{%- assign faqpage = site.pages | where: "url", "/faq/" | first %}
+{% for item in faqpage.faq %}
+Q: {{ item.q }}
+A: {{ item.a | markdownify | strip_html | strip }}
+{% endfor %}

@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+# Search engines and AI agents are welcome to read this site, including for search,
+# for answering questions (AI input) and for training. Every page is public.
+User-agent: *
+Allow: /
+
+# AI crawlers, listed explicitly so the intent is clear.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+# Plain-text summary for language models: {{ '/llms.txt' | absolute_url }}

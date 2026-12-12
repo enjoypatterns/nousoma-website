@@ -1,0 +1,29 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-about">
+      <p class="footer-brand"><img src="{{ '/assets/images/brand-64.png' | relative_url }}" alt="" width="28" height="28" loading="lazy"> {{ site.title }}</p>
+      <p class="muted small">{{ site.tagline }}. <em>Nous</em> is Greek for mind, <em>soma</em> for body.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="{{ '/features/' | relative_url }}">Features</a></li>
+        <li><a href="{{ '/app-blocker/' | relative_url }}">App blocker</a></li>
+        <li><a href="{{ '/camera-rep-counter/' | relative_url }}">Rep counter</a></li>
+        <li><a href="{{ '/brain-training/' | relative_url }}">Brain training</a></li>
+        <li><a href="{{ '/breathing-and-focus/' | relative_url }}">Breathing &amp; focus</a></li>
+        <li><a href="{{ '/pricing/' | relative_url }}">Pricing</a></li>
+        <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+        <li><a href="{{ '/privacy/' | relative_url }}">Privacy</a></li>
+        <li><a href="{{ '/terms/' | relative_url }}">Terms</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+        {%- if site.contact_email != "" %}
+        <li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>
+        {%- endif %}
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap">
+    <p class="muted small">&copy; {{ site.time | date: "%Y" }} {{ site.title }}. This website uses no cookies, analytics or third-party scripts. Apple, iPhone and Apple Watch are trademarks of Apple Inc.</p>
+  </div>
+</footer>
