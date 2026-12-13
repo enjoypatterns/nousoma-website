@@ -31,7 +31,7 @@ Edit `_config.yml`:
 - `url`: `https://nousoma.app`, the custom domain (also in `CNAME` and in Settings → Pages).
 - `app_store_url` and `app_store_id`: empty until the app is live. While empty, buttons read
   "Coming soon to the App Store", there's no Smart App Banner and no `downloadUrl` in the structured data.
-- `contact_email`: empty hides it; the privacy and terms pages then point to the App Store support link.
+- `contact_email`: `hi@nousoma.app`, forwarded by Cloudflare Email Routing. Used on `/support/` (the app's Settings → Support link; `/contact/` redirects there), in the footer, and on the privacy and terms pages. Empty hides it.
 - `app.lifetime_price` / `lifetime_display`: £14.99, as in `docs/appstore.md`. Change both if the price test changes it.
 - The privacy policy and terms are the app's drafts (`docs/site/` in the app repo), rewritten for the
   site. The terms were marked "to be reviewed by a lawyer before launch": do that before going live, and

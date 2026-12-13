@@ -36,6 +36,7 @@ Key facts:
 - [Breathing and focus]({{ '/breathing-and-focus/' | absolute_url }}): breathing patterns and evidence, focus timer, journal
 - [Pricing]({{ '/pricing/' | absolute_url }}): free trial and Lifetime
 - [FAQ]({{ '/faq/' | absolute_url }}): common questions
+- [Contact and support]({{ '/support/' | absolute_url }}): email {{ site.contact_email }} with questions, feature ideas or bug reports
 - [Privacy policy]({{ '/privacy/' | absolute_url }})
 - [Terms of use]({{ '/terms/' | absolute_url }})
 

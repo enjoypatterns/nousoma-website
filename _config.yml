@@ -23,8 +23,8 @@ app_store_url: ""
 # The numeric App Store ID (from the App Store URL, without "id"). Safari on iPhone
 # uses it to show Apple's Smart App Banner at the top of every page.
 app_store_id: ""
-# Shown in the footer and on the privacy, terms and feedback pages. Empty hides it.
-contact_email: ""
+# Shown in the footer and on the privacy, terms and support pages. Empty hides it.
+contact_email: "hi@nousoma.app"
 
 author:
   name: Nousoma
@@ -60,6 +60,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-paginate
+  - jekyll-redirect-from
 
 # Blog list: 6 posts per page. Page 1 is /blog/, then /blog/page/2/ and so on.
 paginate: 6
