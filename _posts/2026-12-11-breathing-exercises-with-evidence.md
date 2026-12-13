@@ -1,14 +1,14 @@
 ---
-title: "Breathing exercises with evidence behind them, and the ones we left out"
+title: "Breathing exercises with evidence behind them"
 description: >-
-  Resonance breathing, cyclic sighing, box breathing and 4-7-8: what the
-  research says about each, and why Nousoma leaves out Wim Hof-style breathing.
+  Which breathing exercises have evidence behind them: resonance breathing,
+  cyclic sighing, box breathing and 4-7-8, and why Nousoma leaves out Wim Hof.
 tags: [calm, breathing, research]
 ---
 
-There are dozens of named breathing techniques, and most come with big promises. When we added breathing to Nousoma, we set one rule: a pattern goes in only if a study backs a specific benefit, and the app says what that study found, right on the start screen.
+There are dozens of named breathing exercises, and most come with big promises. When we added breathing to Nousoma, we set one rule: a pattern goes in only if a study backs a specific benefit, and the app says what that study found, right on the start screen.
 
-Four patterns made it. Here's what the research says about each, in plain words, and what we left out.
+Four patterns made it, and a few popular ones didn't.
 
 ## The short version
 
@@ -44,7 +44,7 @@ One caution: a smaller follow-up, shown as a conference poster in 2024, didn't f
 
 Box breathing is popular, easy to remember, and slows you down to about four breaths a minute. Slow breathing in general has a good research base: a 2018 systematic review by Zaccaro and colleagues found it linked with higher heart rate variability and feeling calmer. But box breathing itself has had little direct study, and the app says so.
 
-In Nousoma, a few box breaths can also be the task that opens a locked app. It's the calm way in.
+In Nousoma, a few box breaths can also be [the task that opens a locked app]({{ '/app-blocker/' | relative_url }}).
 
 ## 4-7-8: the long breath out
 
@@ -58,9 +58,9 @@ The long exhale is the calming part. A small 2022 study of 43 young adults in *P
 - **Alternate-nostril breathing.** The evidence is low quality, and an app can't see which nostril you're using.
 - **A separate "long exhale" pattern.** Whether a longer out-breath beats evenly paced slow breathing is still argued about. Resonance breathing covers the well-supported part.
 
-## How breathing works in Nousoma
+## How the breathing exercises work in Nousoma
 
-Pick a pattern and follow the circle: it grows as you breathe in, holds, and shrinks as you breathe out. A soft pop marks each change, and your iPhone gives a light tap as you breathe in, so you can close your eyes. There's no voice. Sessions fill your daily meter and can be saved to Apple Health as mindful minutes.
+Pick a pattern and follow the circle: it grows as you breathe in, holds, and shrinks as you breathe out. A soft pop marks each change, and your iPhone gives a light tap as you breathe in, so you can close your eyes. There's no voice. Sessions fill your daily meter and can be saved to Apple Health as mindful minutes, along with [the app's other Health features]({{ '/features/' | relative_url }}#calm).
 
 <div class="callout"><p>Breathing exercises aren't a treatment for anxiety, panic attacks or any medical condition. If you feel light-headed, stop and breathe normally. If you're struggling, please talk to a doctor.</p></div>
 

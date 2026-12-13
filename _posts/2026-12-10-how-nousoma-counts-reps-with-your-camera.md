@@ -1,14 +1,14 @@
 ---
-title: "How Nousoma counts push-ups and squats with your iPhone camera"
+title: "How the camera rep counter counts push-ups and squats"
 description: >-
-  Nousoma counts reps with on-device body-pose detection and records nothing.
-  Here's how it works, where to put your phone, and why it counts in good faith.
+  How Nousoma's camera rep counter works: on-device body-pose detection that
+  records nothing, where to put your phone, and which reps count.
 tags: [body, how it works, privacy]
 ---
 
 Every app that lets you unlock your phone with exercise has the same weak spot: if you can type "10" and tap Done, the squats are optional. So Nousoma doesn't have a "count it myself" button. Reps and holds are counted by the camera, or not at all.
 
-That only works if the counting is fair, private and forgiving of real rooms. Here's how it works.
+That only works if the counting is fair, private and forgiving of small rooms.
 
 ## The short version
 
@@ -17,7 +17,7 @@ That only works if the counting is fair, private and forgiving of real rooms. He
 - Frames are processed **in memory and thrown away**. Nothing is recorded, saved or uploaded.
 - It counts **in good faith**: reps a little short of full depth count; barely moving doesn't.
 
-## From pixels to a skeleton
+## How the camera finds your body
 
 When you start a camera exercise, Nousoma asks iOS for live video and hands each frame to Vision's body-pose detector. Vision returns the positions of your joints, such as shoulders, elbows, hips, knees and ankles, each with a confidence score.
 
@@ -25,7 +25,7 @@ Nousoma ignores joints Vision isn't sure about and smooths the rest, so one shak
 
 All of this happens on your iPhone. There's no server to send video to, and the frames are gone as soon as they're measured.
 
-## From a skeleton to a rep
+## How a rep is counted
 
 A rep is a journey: down, then back up. Each exercise has a small set of rules, a *state machine*, describing that journey.
 
@@ -35,7 +35,7 @@ For a **push-up**, it watches your elbows and how close your shoulders come to t
 
 **Planks and wall sits** are timed rather than counted: the clock runs while your body stays straight, or your thighs stay level, and pauses if you drop out of position.
 
-## Built for real rooms
+## Which reps count
 
 Early versions were strict, and it showed. People with little floor space, or doing reps close to the phone, lost reps they had honestly done.
 
@@ -46,7 +46,7 @@ So the counter now counts in good faith. It was tuned against real recordings:
 - **Knee push-ups** count.
 - **Barely moving, nodding, arm curls and standing up straight** don't, and neither do reps too fast to be real.
 
-It's a coach, not a judge at a competition. The aim is that if you did the work, you get the rep.
+If you did the work, you should get the rep.
 
 ## Where to put your phone
 
@@ -63,10 +63,10 @@ Every camera exercise opens with a short looping figure showing the movement, wh
 
 It's tempting to add a button for when the camera can't see you. We tried it, and it turned every workout into a tap. If your phone is locking Instagram behind ten squats, the squats have to be real for it to mean anything.
 
-If you'd rather not use the camera at all, that's fine: mind tasks like mental math or a chess puzzle, and box breathing, can open locks too.
+If you'd rather not use the camera at all, that's fine: mind tasks like [mental math or a chess puzzle]({{ '/brain-training/' | relative_url }}), and [box breathing]({{ '/breathing-and-focus/' | relative_url }}), can open locks too.
 
 ## What happens to the reps
 
-Your reps fill the **Soma** meter, earn XP and keep your streak going. Verified reps go to a Game Center leaderboard, and, if you turn on Apple Health, each session is saved there as a workout. The video never is.
+Your reps fill the **Soma** meter, earn XP and keep your streak going. Verified reps go to a Game Center leaderboard, and, if you turn on Apple Health, each session is saved there as a workout.
 
 See the full list of exercises on the [rep counter page]({{ '/camera-rep-counter/' | relative_url }}), or read [how app locks work]({{ '/app-blocker/' | relative_url }}).

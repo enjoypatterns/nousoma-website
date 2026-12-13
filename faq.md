@@ -1,5 +1,6 @@
 ---
-title: Frequently asked questions
+title: "Nousoma FAQ: app locks, privacy and pricing"
+heading: Frequently asked questions
 eyebrow: FAQ
 description: >-
   Answers about Nousoma: app locks and emergency unlocks, how the camera counts reps, privacy, Apple Health, Apple Watch, pricing and the free trial.
@@ -7,7 +8,7 @@ permalink: /faq/
 last_modified_at: 2026-12-12
 faq:
   - q: "What is Nousoma?"
-    a: "A body and mind coach for iPhone. It gives you short daily tasks for your body (push-ups, squats and more, counted by your camera), your mind (reads and quizzes, mental math, puzzles, flashcards) and calm (breathing, focus, journal). If you like, it locks distracting apps until you've done one."
+    a: "An iPhone app that makes your phone work for you again, not against you: less mindless scrolling, more of what keeps your body and mind sharp. Its two main tools are app locks, which keep distracting apps closed until you've done a short task, and a routine builder for short sessions that fit your day. The tasks are for your body (push-ups, squats and more, counted by your camera), your mind (reads and quizzes, mental math, puzzles, flashcards) and calm (breathing, focus, journal)."
   - q: "What does the name mean?"
     a: "It joins two Greek words: *nous*, the mind, and *soma*, the body. The app's two daily meters carry the same names."
   - q: "How do app locks work?"

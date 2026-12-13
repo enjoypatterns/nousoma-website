@@ -1,19 +1,20 @@
 ---
-title: "Introducing Nousoma: train first, then earn your scroll"
+title: "Introducing Nousoma: make your phone work for you again"
 description: >-
-  Nousoma is a body and mind coach for iPhone that locks distracting apps until you do a short task. What it does, who it's for and why it's built this way.
+  Nousoma is an iPhone app blocker that unlocks your apps after a short task for your body or mind. What it does, who it's for and why it's built this way.
 tags: [nousoma, habits, screen time]
 ---
 
 Most of us don't need another app telling us how much time we spend on our phones. Screen Time already does that, every Sunday, and we already know. What we need is a reason to put the phone down that's better than willpower at eleven at night.
 
-Nousoma is our answer. It's a coach for your body and your mind, with one unusual trick: it can keep the apps that eat your day locked until you've done something good for yourself.
+Nousoma is our answer. It helps your phone work for you again, not against you: less mindless scrolling, more of what keeps your body and mind sharp. It has two main tools. App locks keep the apps that eat your day closed until you've done something good for yourself, and the routine builder turns a few exercises into a short routine that fits your day.
 
 ## The short version
 
-- **Short tasks for body, mind and calm.** Push-ups and squats counted by your camera, a short read with a quiz, mental math, chess puzzles, flashcards, breathing, a focus timer and a journal.
 - **App locks that ask for a task.** Pick the apps you lose time to. To open one, do ten squats or five math problems, and it opens for as long as you set.
-- **Private by design.** No account, no ads, no Nousoma server. The camera counts reps on your iPhone and never records.
+- **A routine builder.** Chain tasks into a short routine, with rests, and give it a reminder or a wake-up alarm.
+- **Short tasks for body, mind and calm.** Push-ups and squats counted by your camera, a short read with a quiz, mental math, chess puzzles, flashcards, breathing, a focus timer and a journal.
+- **Private.** No account, no ads, no Nousoma server. The camera counts reps on your iPhone and never records.
 - **Pay once.** A week free, then a single Lifetime purchase. No subscription.
 
 ## Why "Nousoma"
@@ -24,7 +25,7 @@ The name joins two Greek words: *nous*, the mind, and *soma*, the body. The app 
 
 Habits run on cues. You unlock your phone, your thumb finds the same app, and twenty minutes go missing. Timers and limits try to interrupt that, but they're easy to wave away: iOS offers "One more minute" and "Ignore limit" right on the screen.
 
-Nousoma puts a small, useful task in the way instead. It's long enough to break the reflex and short enough to do when you genuinely want the app. Either outcome is a win. You get your scroll and ten squats. Or, in the time it takes to stand up, you notice you didn't really want it.
+Nousoma puts a small, useful task in the way instead. It's long enough to break the reflex and short enough to do when you genuinely want the app. Either way you win: you get your scroll and ten squats, or, in the time it takes to stand up, you notice you didn't really want it.
 
 Each lock has its own rules. Social apps could be **fully locked** once 30 minutes a day are used, with no way round. The browser could open with a **task**, for 15 minutes at a time. [How app locks work]({{ '/app-blocker/' | relative_url }}) explains all the options.
 
@@ -42,8 +43,6 @@ Each lock has its own rules. Social apps could be **fully locked** once 30 minut
 
 ## What Nousoma doesn't do
 
-We'd rather be clear about this than oversell it.
-
 - **It doesn't make health claims.** Nousoma helps you build better habits. It won't "reverse brain rot", and it isn't medical advice.
 - **It doesn't record you.** Camera frames are processed in memory, on your iPhone, and thrown away. Nothing is saved or uploaded.
 - **It doesn't need an account.** There's no sign-up and no Nousoma server. Your data stays on your phone, or in your own iCloud if you turn on sync.
@@ -58,5 +57,3 @@ Nousoma is for anyone who'd like their phone to nudge them towards a better use 
 ## Price
 
 Nousoma is free to download, with a seven-day trial of everything. After that, Lifetime is a single payment, with Family Sharing. Nothing renews and nothing charges automatically. See [pricing]({{ '/pricing/' | relative_url }}).
-
-Train first, then earn your scroll. We hope it helps.

@@ -2,11 +2,13 @@
 # Built with Jekyll for GitHub Pages. See README.md for local preview and deployment.
 
 title: Nousoma
-tagline: Body & mind coach and app blocker for iPhone
+tagline: App blocker and routine builder for body and mind
 description: >-
-  Nousoma is a body and mind coach for iPhone that locks distracting apps until
-  you do a short task: squats or push-ups counted by your camera, mental math,
-  a chess puzzle or a few slow breaths. Train first, then earn your scroll. No account, and your camera video never leaves your phone.
+  Nousoma helps your iPhone work for you again, not against you: less mindless
+  scrolling, more of what keeps your body and mind sharp. Its two main tools are app
+  locks that open after a short task, like push-ups or squats counted by your camera, or a
+  chess puzzle, and a routine builder for short body and mind sessions that fit your day.
+  No account, and your camera video never leaves your phone.
 lang: en
 
 # The final address. Placeholder until the domain is bought: change it here and in CNAME.
@@ -84,7 +86,7 @@ defaults:
         path: /assets/images/og-image.png
         width: 1200
         height: 630
-        alt: "Nousoma: train first, then earn your scroll. A body and mind coach for iPhone."
+        alt: "Nousoma, the app blocker and routine builder for iPhone: make your phone work for you again."
 
 exclude:
   - README.md

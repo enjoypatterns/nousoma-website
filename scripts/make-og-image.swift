@@ -40,9 +40,9 @@ func draw(_ text: String, _ font: NSFont, _ hex: UInt32, x: CGFloat, top: CGFloa
     let r = attr.boundingRect(with: NSSize(width: width, height: 400), options: [.usesLineFragmentOrigin])
     attr.draw(with: NSRect(x: x, y: CGFloat(h) - top - r.height, width: width, height: r.height), options: [.usesLineFragmentOrigin])
 }
-draw("BODY AND MIND COACH FOR IPHONE", figtree(24, .semibold), 0x4F4596, x: 80, top: 150, kern: 2)
+draw("APP BLOCKER AND ROUTINE BUILDER", figtree(24, .semibold), 0x4F4596, x: 80, top: 150, kern: 2)
 draw("Nousoma", figtree(104, .semibold), 0x202022, x: 76, top: 196)
-draw("Train first,\nthen earn your scroll.", figtree(48, .regular), 0x5F5858, x: 80, top: 336)
+draw("Make your phone work\nfor you again.", figtree(46, .regular), 0x5F5858, x: 80, top: 336)
 NSGraphicsContext.restoreGraphicsState()
 try rep.representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: out))
 print("wrote \(out)")

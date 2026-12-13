@@ -1,6 +1,6 @@
 # Nousoma website
 
-Promotional site and blog for **Nousoma**, the body and mind coach and app blocker for iPhone
+Promotional site and blog for **Nousoma**, the app blocker and routine builder for body and mind on iPhone
 (the app's code still calls it Gymnie). Built with Jekyll for GitHub Pages, modelled on the
 Hedgehog Bits site. No cookies, analytics, third-party requests or JavaScript.
 
@@ -28,7 +28,7 @@ Colours, type and shapes follow the app's design tokens (`GymnieDesign/Sources/T
 
 Edit `_config.yml`:
 
-- `url`: **placeholder `https://nousoma.app`.** Set the real domain, and add a `CNAME` file with it.
+- `url`: `https://nousoma.app`, the custom domain (also in `CNAME` and in Settings → Pages).
 - `app_store_url` and `app_store_id`: empty until the app is live. While empty, buttons read
   "Coming soon to the App Store", there's no Smart App Banner and no `downloadUrl` in the structured data.
 - `contact_email`: empty hides it; the privacy and terms pages then point to the App Store support link.

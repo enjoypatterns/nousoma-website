@@ -10,21 +10,21 @@ lead: >-
   quiz, mental math that adapts to you, memory and attention games, chess
   puzzles and flashcards with spaced repetition.
 description: >-
-  Short brain workouts: a read and quiz, adaptive mental math, memory, Stroop, Schulte tables, chess puzzles and FSRS flashcards with Anki import.
+  Brain training in short sessions: a read and quiz, adaptive mental math, memory and Stroop games, chess puzzles, and flashcards with Anki import.
 permalink: /brain-training/
 last_modified_at: 2026-12-12
 faq:
   - q: "Where do the articles come from?"
     a: "They're short pieces adapted from Wikipedia under the CC BY-SA 4.0 licence. Each one names and links its source. You choose the topics you'd like to read about."
   - q: "Does brain training make you smarter?"
-    a: "We don't claim that. What Nousoma offers is a better use of a few spare minutes: something to read and remember, practice at mental arithmetic and a moment of focused attention, instead of another scroll. That's a habit worth building on its own."
+    a: "We don't claim that. What Nousoma offers is a better use of a few spare minutes: something to read and remember, practice at mental arithmetic and a moment of focused attention, instead of another scroll."
   - q: "Can I import my Anki decks?"
     a: "Yes. Import an `.apkg` file from Files and its cards join your flashcards, scheduled with the FSRS algorithm. For decks from recent Anki versions, tick *Support older Anki versions* when you export."
   - q: "Where are the chess puzzles from?"
     a: "From the Lichess puzzle database, which is free to use (CC0). About 2,000 are built into the app, so they work offline."
 ---
 
-## Six ways to use your head
+## Six brain workouts in the app
 
 <div class="grid">
   <div class="card tint-lavender">
@@ -54,7 +54,7 @@ faq:
   </div>
   <div class="card tint-lavender">
     <p class="card-overline">Flashcards</p>
-    <h3>Remember for good</h3>
+    <h3>Remember what you learn</h3>
     <p class="muted">Spaced repetition with FSRS-5, the open scheduling algorithm that is also built into Anki. Write your own cards, save them from articles or import Anki decks.</p>
   </div>
 </div>
@@ -63,9 +63,9 @@ faq:
 
 On iPhones with Apple Intelligence, there's one more: after reading, write two or three sentences about what you learnt, and Apple's on-device model checks them against the article's key points. Nothing you write leaves your iPhone. On other iPhones this task is simply hidden.
 
-## Small sessions, real progress
+## Progress you can see
 
-Every mind task fills your **Nous** meter and earns XP. Game Center keeps a leaderboard of articles read, and your weekly recap shows how much you learnt. It's the same loop that makes a feed hard to put down, pointed at something you'll still have tomorrow.
+Every mind task fills your **Nous** meter and earns XP. Game Center keeps a leaderboard of articles read, and your weekly recap shows how much you learnt.
 
 ## Use it as a key
 

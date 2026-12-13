@@ -6,11 +6,11 @@ heading: Breathing, focus and a journal, for the slower minutes
 eyebrow: Calm
 tint: mist
 lead: >-
-  Four guided breathing patterns, each with the research behind it. A focus
-  timer that can lock distracting apps. A journal that asks one good question.
-  The calm side of Nousoma.
+  Four guided breathing exercises, each with the research behind it, a focus
+  timer that can lock distracting apps, and a journal that asks one good question
+  at a time.
 description: >-
-  Guided breathing (resonance, cyclic sighing, box, 4-7-8) with the evidence for each, a focus timer that locks apps, and a private journal.
+  Guided breathing exercises (resonance, cyclic sighing, box, 4-7-8) with the evidence for each, a focus timer that locks apps, and a private journal.
 permalink: /breathing-and-focus/
 last_modified_at: 2026-12-12
 faq:
@@ -24,7 +24,7 @@ faq:
     a: "Yes. Entries stay on your iPhone. Follow-up questions and weekly summaries come from Apple's on-device model, so your words aren't sent anywhere. If you turn on iCloud sync, the journal is left out unless you choose to include it."
 ---
 
-## Breathing, with the evidence on the label
+## Breathing exercises, with the evidence on the label
 
 We only add a breathing pattern when a study backs a specific benefit, and each one says what that is. Pick a pattern on the start screen and follow the circle.
 

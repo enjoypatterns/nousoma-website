@@ -1,17 +1,19 @@
 ---
-title: Features
+title: "Nousoma features: app locks, routines and more"
+heading: Features
 eyebrow: Features
 description: >-
-  Everything in Nousoma: Screen Time app locks, camera-counted workouts, reads and quizzes, brain games, flashcards, breathing, focus, journal and routines.
+  Every Nousoma feature: Screen Time app locks, a routine builder, camera-counted workouts, brain games, flashcards, breathing, a focus timer and a journal.
 lead: >-
-  A coach for your body and mind, and a lock for the apps that get in the way.
-  Here is everything in the app.
+  Two main tools: app locks for the apps that get in the way, and a routine builder
+  for short sessions that keep your body and mind sharp. Here is everything in the app.
 permalink: /features/
 last_modified_at: 2026-12-12
 ---
 
-<div class="grid wide">
+<div class="grid grid-nav wide">
   <a class="card tint-lavender card-nav" href="#app-locks"><p class="card-overline">Locks</p><h3>App locks</h3></a>
+  <a class="card tint-butter card-nav" href="#routines"><p class="card-overline">Your day</p><h3>Routines</h3></a>
   <a class="card tint-peach card-nav" href="#body"><p class="card-overline">Soma</p><h3>Body</h3></a>
   <a class="card tint-lavender card-nav" href="#mind"><p class="card-overline">Nous</p><h3>Mind</h3></a>
   <a class="card tint-mist card-nav" href="#calm"><p class="card-overline">Calm</p><h3>Calm</h3></a>
@@ -29,6 +31,13 @@ Built on Apple's Screen Time, for locking your own apps. [More about app locks](
 - **Emergency unlock** on task-unlock locks: tap twice. It costs a streak freeze, or your streak.
 - **Estimated free screen time** across all your locks, and a record of **days within limits**.
 - On iOS 26.5 and later, the lock screen names the app and opens Nousoma straight into the unlock choice.
+
+## Routines {#routines}
+
+- **Routine builder:** pick steps for body, mind and calm, set a target for each, reorder them and add rests between them. Start from a ready-made routine or build your own.
+- **Reminders** on the days and at the times you choose, opening straight into the routine or task.
+- **Wake-up alarms** that ring again until you start your morning routine. Choose from five original tones, or use a clip of any unprotected audio file from Files.
+- **The key to a lock:** a routine can be the way to unlock your locked apps.
 
 ## Body {#body}
 
@@ -69,12 +78,6 @@ Every camera exercise starts with a looping demo of the movement. Video is proce
 - **Focus timer:** Pomodoro, 10 to 90 minutes, that can lock apps while you work. Live Activity on the Lock Screen.
 - **Journal:** morning intention, evening reflection or free write, with an on-device follow-up question and a weekly summary.
 - **Mood check-ins** saved to Apple Health as State of Mind, and mindful minutes for breathing and journalling.
-
-## Routines, reminders and alarms
-
-- **Routines:** chain tasks with rests between them, reorder steps, start from a template or build your own. A routine can also be the key to a lock.
-- **Reminders** on the days and at the times you choose, opening straight into the task.
-- **Wake-up alarms** that ring again until you start your morning routine. Choose from five original tones, or use a clip of any unprotected audio file from Files.
 
 ## Progress
 

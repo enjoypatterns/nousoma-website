@@ -2,13 +2,13 @@
 layout: landing
 title: "App blocker for iPhone that asks for a task first"
 crumb: App blocker
-heading: An app blocker that asks for ten squats, not a passcode
+heading: An app blocker for iPhone that asks for a short task first
 eyebrow: App locks
 tint: lavender
 lead: >-
-  Nousoma locks the apps you lose time to. To open one, do a short task: squats
-  counted by your camera, a few math problems, a chess puzzle or a routine.
-  Or lock them fully once your free time is used.
+  Nousoma locks the iPhone apps you lose time to. To open one, do a short task:
+  push-ups or squats counted by your camera, a few math problems, a chess puzzle
+  or a routine. Or lock them fully once your free time is used.
 description: >-
   An iPhone app blocker built on Screen Time: locked apps open after a short body or mind task, or stay fully locked once your daily free time runs out.
 permalink: /app-blocker/

@@ -26,7 +26,7 @@ faq:
     a: "No. Reps and holds are counted only by the camera, so a finished workout really was done. If you'd rather not use the camera, the brain and calm tasks work without it."
 ---
 
-## What it counts
+## Which exercises it counts
 
 <div class="grid">
   <div class="card tint-peach">
@@ -74,10 +74,10 @@ Not everyone has a gym's worth of floor. The counter was tuned on real recording
 
 <div class="callout"><p><strong>Look after yourself.</strong> Nousoma suggests short exercises, not medical advice. Stop if anything hurts or you feel dizzy, leave space around you, and check with a doctor first if you have a health condition.</p></div>
 
-## Private by design
+## What happens to the camera video
 
-The camera is used for one thing: counting. Pose detection runs on your iPhone with Apple's Vision framework. Frames are processed live in memory and discarded straight away, and nothing is recorded, saved or uploaded. You can read the details in the [privacy policy]({{ '/privacy/' | relative_url }}).
+Nousoma uses the camera only to count. Pose detection runs on your iPhone with Apple's Vision framework, and each frame is thrown away as soon as it's measured. The [privacy policy]({{ '/privacy/' | relative_url }}) has the details.
 
-## Earn your scroll
+## Earn time on your apps
 
 Any of these can be the price of opening a locked app: 10 squats before Instagram, 15 jumping jacks before YouTube, a 30-second plank before the browser. See [how app locks work]({{ '/app-blocker/' | relative_url }}).

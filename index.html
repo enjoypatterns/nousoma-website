@@ -1,21 +1,21 @@
 ---
 layout: default
 description: >-
-  Nousoma locks distracting apps until you do a short task: squats counted by your camera, mental math or a few slow breaths. Train first, then earn your scroll.
+  Nousoma is an app blocker and routine builder for iPhone. Build short body and mind routines, then use them to wake up, take breaks and unlock your apps.
 ---
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Body and mind coach for iPhone</p>
-      <h1>Train first, then earn your scroll.</h1>
+      <p class="eyebrow">App blocker and routine builder for iPhone</p>
+      <h1>Make your phone work for you again.</h1>
       <p class="lead">
-        Nousoma keeps the apps that eat your day locked until you've done something good for yourself:
-        ten squats counted by your camera, five mental-math problems, a chess puzzle or a few slow breaths.
-        Small sessions, every day, that help you build better habits.
+        Less mindless scrolling, more of what keeps your body and mind sharp. Build short routines from
+        push-ups, squats and other exercises counted by your camera, a chess puzzle or a minute of breathing.
+        Then use them to start your morning, take a break during the day, or unlock the apps you've locked.
       </p>
       <div class="actions">
         {% include app-store-button.html %}
-        <a class="button button-secondary" href="{{ '/app-blocker/' | relative_url }}">How app locks work</a>
+        <a class="button button-secondary" href="#how">See how it works</a>
       </div>
       <p class="muted small hero-note">For iPhone, {{ site.app.os_requirement }}. Free for {{ site.app.trial_days }} days, then one payment for life. No subscription, no account.</p>
     </div>
@@ -28,49 +28,25 @@ description: >-
   </div>
 </section>
 
-<section class="section" aria-labelledby="pillars">
+<section class="section" aria-labelledby="why">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Nous + soma</p>
-      <h2 id="pillars">Mind and body, a few minutes at a time</h2>
-      <p class="muted">The name joins two Greek words: <em>nous</em>, the mind, and <em>soma</em>, the body. Every task in the app trains one of them, or helps you slow down.</p>
+      <p class="eyebrow">Why</p>
+      <h2 id="why">Many apps are built to keep you scrolling</h2>
+      <p class="muted">Social and video apps are designed to hold your attention for as long as they can. Willpower alone is a weak match for that, and the time comes out of the rest of your day.</p>
     </div>
-    <div class="pillars">
-      <div class="card tint-peach">
-        <p class="card-overline">Soma · body</p>
-        <h3>Reps your camera counts</h3>
-        <p class="muted">Prop your iPhone up and move. Nousoma watches your pose on the device and counts each good rep.</p>
-        <ul class="card-list">
-          <li>Push-ups, squats and lunges</li>
-          <li>Jumping jacks and high knees</li>
-          <li>Planks and wall sits, timed</li>
-          <li>Stretches, intervals and steps</li>
-        </ul>
-        <a class="card-link" href="{{ '/camera-rep-counter/' | relative_url }}">The rep counter &rarr;</a>
+    <div class="grid">
+      <div class="card">
+        <h3>Feeds with no bottom</h3>
+        <p class="muted">Endless feeds, autoplay and notifications make it easy to start and hard to stop, so a quick look often lasts far longer than you meant.</p>
       </div>
-      <div class="card tint-lavender">
-        <p class="card-overline">Nous · mind</p>
-        <h3>Short brain workouts</h3>
-        <p class="muted">Read something worth knowing, then prove it. Or warm up your head with a quick game.</p>
-        <ul class="card-list">
-          <li>Short reads with a five-question quiz</li>
-          <li>Mental math, memory and Stroop</li>
-          <li>Schulte tables and chess puzzles</li>
-          <li>Flashcards with spaced repetition</li>
-        </ul>
-        <a class="card-link" href="{{ '/brain-training/' | relative_url }}">Brain training &rarr;</a>
+      <div class="card">
+        <h3>Limits you can skip</h3>
+        <p class="muted">Screen Time can set limits, but &ldquo;One more minute&rdquo; and &ldquo;Ignore limit&rdquo; are always one tap away.</p>
       </div>
-      <div class="card tint-mist">
-        <p class="card-overline">Calm</p>
-        <h3>A minute to reset</h3>
-        <p class="muted">Not every unlock has to be a workout. Some of the best ones are a slower breath.</p>
-        <ul class="card-list">
-          <li>Four breathing patterns, with the evidence</li>
-          <li>A focus timer that can lock apps</li>
-          <li>A journal with morning and evening prompts</li>
-          <li>Mood check-ins saved to Apple Health</li>
-        </ul>
-        <a class="card-link" href="{{ '/breathing-and-focus/' | relative_url }}">Breathing and focus &rarr;</a>
+      <div class="card">
+        <h3>The good stuff gets squeezed</h3>
+        <p class="muted">Moving, learning something new and a quiet minute to breathe are the first things to go when a feed fills every gap.</p>
       </div>
     </div>
   </div>
@@ -79,23 +55,23 @@ description: >-
 <section class="section" aria-labelledby="how">
   <div class="wrap two-col">
     <div>
-      <p class="eyebrow">How it works</p>
-      <h2 id="how">The scroll is still there. It just costs ten squats.</h2>
-      <p class="muted">Nousoma uses Apple's Screen Time to put a lock on the apps you choose. Opening one asks for a task first.</p>
+      <p class="eyebrow">How</p>
+      <h2 id="how">Build routines that keep your body and mind fresh</h2>
+      <p class="muted">A routine is a few short tasks for your body, your mind or both. Build it once, then put it to work.</p>
       <ol class="steps">
-        <li><p><strong>Pick the apps that pull you in.</strong> Social media, video, games, the browser: you choose, and you can make several locks with different rules.</p></li>
-        <li><p><strong>Open one, get a nudge.</strong> Instead of the feed you see that it's locked by Nousoma, with a way to earn it.</p></li>
-        <li><p><strong>Do a short task.</strong> The body task or the mind task you picked, or a whole routine. Finish it and the apps open for the time you set.</p></li>
+        <li><p><strong>Build a routine.</strong> Pick the tasks, such as push-ups or a plank counted by your camera, mental math, a chess puzzle or a minute of breathing. Set a target for each and add rests, or start from a ready-made routine.</p></li>
+        <li><p><strong>Fit it into your day.</strong> A wake-up alarm rings until you start your morning routine, and reminders nudge you at the times you choose.</p></li>
+        <li><p><strong>Make it the key to your apps, if you like.</strong> Lock the apps that pull you in. A routine, or a single task, opens them for the time you set.</p></li>
       </ol>
-      <p><a href="{{ '/app-blocker/' | relative_url }}">More about app locks &rarr;</a></p>
+      <p><a href="{{ '/features/#routines' | relative_url }}">More about routines &rarr;</a></p>
     </div>
     <figure class="phone-figure">
       <div class="phone" aria-hidden="true">
-        <p class="phone-overline">Unlock Instagram</p>
-        <p class="phone-title">Earn 15 minutes</p>
+        <p class="phone-overline">Your routine &middot; 3 steps</p>
+        <p class="phone-title">Morning reset</p>
         <div class="phone-row tint-peach">
           <span class="phone-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#7A5310" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6l-4 7M12 13l4 7M7 10h10"/></svg></span>
-          <span><strong>10 squats</strong>Counted by the camera</span>
+          <span><strong>10 push-ups</strong>Counted by the camera</span>
         </div>
         <div class="phone-row tint-lavender">
           <span class="phone-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#4F4596" stroke-width="1.8" stroke-linecap="round"><path d="M5 7h6M8 4v6M14 7h5M5 17h6M14 15l5 5M19 15l-5 5"/></svg></span>
@@ -103,11 +79,12 @@ description: >-
         </div>
         <div class="phone-row tint-mist">
           <span class="phone-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#595366" stroke-width="1.8" stroke-linecap="round"><path d="M4 12h3l2-6 3 12 2-6h6"/></svg></span>
-          <span><strong>Morning stretch</strong>A routine, 4 steps</span>
+          <span><strong>Box breathing</strong>1 minute</span>
         </div>
-        <p class="phone-link">Emergency unlock</p>
+        <p class="phone-button">Start routine</p>
+        <p class="phone-link">Alarm at 7:00 &middot; Unlocks Instagram for 15 min</p>
       </div>
-      <figcaption class="muted small">An illustration of the unlock choices. You decide which tasks and how long apps stay open.</figcaption>
+      <figcaption class="muted small">An illustration of a routine. You choose the tasks, their targets and what the routine is for.</figcaption>
     </figure>
   </div>
 </section>
@@ -137,25 +114,49 @@ description: >-
   </div>
 </section>
 
-<section class="section" aria-labelledby="rhythm">
+<section class="section" aria-labelledby="pillars">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Your day</p>
-      <h2 id="rhythm">Routines that start themselves</h2>
-      <p class="muted">Habits stick when they have a time and a place. Nousoma gives them both.</p>
+      <p class="eyebrow">What</p>
+      <h2 id="pillars">One app that packages it all</h2>
+      <p class="muted">The routine builder, app locks, alarms and reminders, and the tasks that go in them. The name joins two Greek words: <em>nous</em>, the mind, and <em>soma</em>, the body. Every task trains one of them, or helps you slow down.</p>
     </div>
-    <div class="grid">
-      <div class="card">
-        <h3>Routines</h3>
-        <p class="muted">String tasks together, with rests between them: a morning stretch, a desk break, a wind-down. Start from a template or build your own.</p>
+    <div class="pillars">
+      <div class="card tint-peach">
+        <p class="card-overline">Soma · body</p>
+        <h3>Reps your camera counts</h3>
+        <p class="muted">Prop your iPhone up and move. Nousoma watches your pose on the device and counts each good rep.</p>
+        <ul class="card-list">
+          <li>Push-ups, squats and lunges</li>
+          <li>Jumping jacks and high knees</li>
+          <li>Planks and wall sits, timed</li>
+          <li>Stretches, intervals and steps</li>
+        </ul>
+        <a class="card-link" href="{{ '/camera-rep-counter/' | relative_url }}">The rep counter &rarr;</a>
       </div>
-      <div class="card">
-        <h3>Wake-up alarms</h3>
-        <p class="muted">A real alarm that rings again until you start your morning routine. Pick one of our original tones or a sound of your own from Files.</p>
+      <div class="card tint-lavender">
+        <p class="card-overline">Nous · mind</p>
+        <h3>Short brain workouts</h3>
+        <p class="muted">Read something worth knowing, then prove it. Or warm up your head with a quick game.</p>
+        <ul class="card-list">
+          <li>Short reads with a five-question quiz</li>
+          <li>Mental math, memory and Stroop</li>
+          <li>Schulte tables and chess puzzles</li>
+          <li>Flashcards with spaced repetition</li>
+        </ul>
+        <a class="card-link" href="{{ '/brain-training/' | relative_url }}">Brain training &rarr;</a>
       </div>
-      <div class="card">
-        <h3>Reminders</h3>
-        <p class="muted">A gentle nudge on the days and at the time you choose, opening straight into the task or routine.</p>
+      <div class="card tint-mist">
+        <p class="card-overline">Calm</p>
+        <h3>A minute to reset</h3>
+        <p class="muted">Breathing counts as a task too, so a routine or an unlock can be a minute of slow breaths.</p>
+        <ul class="card-list">
+          <li>Four breathing patterns, with the evidence</li>
+          <li>A focus timer that can lock apps</li>
+          <li>A journal with morning and evening prompts</li>
+          <li>Mood check-ins saved to Apple Health</li>
+        </ul>
+        <a class="card-link" href="{{ '/breathing-and-focus/' | relative_url }}">Breathing and focus &rarr;</a>
       </div>
     </div>
   </div>
@@ -188,8 +189,8 @@ description: >-
   <div class="wrap two-col">
     <div>
       <p class="eyebrow">Privacy</p>
-      <h2 id="privacy">Your camera, your apps, your business</h2>
-      <p class="muted">There's no account to make and no Nousoma server holding your data. What you do in the app stays on your iPhone, or in your own iCloud if you turn on sync.</p>
+      <h2 id="privacy">Your data stays on your iPhone</h2>
+      <p class="muted">There's no account to make and no Nousoma server. What you do in the app stays on your iPhone, or in your own iCloud if you turn on sync.</p>
       <p><a href="{{ '/privacy/' | relative_url }}">Read the privacy policy &rarr;</a></p>
     </div>
     <table class="spec">

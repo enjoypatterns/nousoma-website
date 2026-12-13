@@ -7,7 +7,7 @@ sitemap: false
 
 > {{ site.description | strip }}
 
-Nousoma is an iPhone app ({{ site.app.os_requirement }}), a body and mind coach and app blocker. The name joins the Greek words nous (mind) and soma (body). It gives short daily tasks for the body, the mind and calm, and can lock distracting apps with Apple's Screen Time until one is done ("Train first, then earn your scroll"). It makes no health claims: it helps people build better habits.
+Nousoma is an iPhone app ({{ site.app.os_requirement }}), an app blocker and routine builder for body and mind. Its aim is to make your phone work for you again, not against you: less mindless scrolling, more of what keeps your body and mind sharp. The name joins the Greek words nous (mind) and soma (body). Its two main tools are app locks (Apple's Screen Time keeps distracting apps closed until a short task or routine is done) and a routine builder (short sessions for body, mind and calm, with reminders or wake-up alarms). The tasks cover the body, the mind and calm. It makes no health claims: it helps people build better habits.
 
 Key facts:
 

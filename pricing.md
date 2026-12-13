@@ -1,8 +1,9 @@
 ---
-title: Pricing
+title: "Nousoma pricing: 7-day free trial, then pay once"
+heading: Pricing
 eyebrow: Pricing
 description: >-
-  Nousoma is free to download with a 7-day free trial of everything. Then Lifetime is one payment. No subscription, and nothing charges automatically.
+  How much Nousoma costs: free to download with a 7-day trial of everything, then a single Lifetime payment. No subscription, and nothing charges automatically.
 lead: >-
   Try everything free for a week. If it helps, pay once and keep it. No
   subscription.
@@ -36,7 +37,7 @@ faq:
     <p class="card-overline">To keep</p>
     <h3>Lifetime</h3>
     <p class="plan-price">{{ site.app.lifetime_display }}</p>
-    <p class="muted">One payment. Yours for good, with Family Sharing.</p>
+    <p class="muted">Pay once and keep everything.</p>
     <ul class="plan-list">
       <li>Everything in the trial, for good</li>
       <li>Every future update</li>

@@ -3,9 +3,13 @@
 Read by the `seo-blog-post` skill. Facts here override the skill's general guidance.
 
 ## Site
-- **What it is:** the website and blog for Nousoma, a body and mind coach and app blocker for iPhone
+- **What it is:** the website and blog for Nousoma, an app blocker and routine builder for body and mind on iPhone
   (iOS 26+). The app repo is `../gymnie-app` (still named Gymnie in code; the product is Nousoma).
   Product facts: `features.md` and the landing pages here; the app's `docs/PROGRESS.md` is the source of truth.
+- **Positioning (from the app's welcome screen):** "Nousoma helps your phone work for you again, not against
+  you: less mindless scrolling, more of what keeps your body and mind sharp." The goal is a phone that works for
+  you; the two main tools are the app locker and the routine builder (the user's call, 2026-12-13), and the
+  body, mind and calm tasks are what goes in them. Lead with the goal, not with "coach".
 - **Audience:** adults who want to scroll less and move, learn and breathe more. Calm, grown-up tone,
   no mascot, no hype.
 - **Never:** health claims ("cures", "reverses brain rot", "boosts IQ"). Say "helps you build better habits".
