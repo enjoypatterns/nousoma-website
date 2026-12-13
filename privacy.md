@@ -35,6 +35,10 @@ You can turn this off at any time in **Settings › Privacy › Share anonymous 
 
 There is no account, no advertising SDK, no tracking and no Nousoma server. Nousoma doesn't ask for App Tracking Transparency permission because it doesn't track you.
 
+## The Blog tab
+
+The app's Blog tab downloads posts from this website (nousoma.app, hosted on GitHub Pages): their text, and their pictures when you open them. It sends nothing about you: these are the same public files anyone can open, and GitHub may keep standard server logs, as for any visit. Posts are shown in the app itself, so reading one isn't counted as a website visit. A link you follow from a post opens in Safari's in-app view and counts as a visit to this website (see below).
+
 ## Purchases and Game Center
 
 Purchases are handled by Apple; we never see your payment details. If you use Game Center, Apple hosts your scores and achievements under Apple's privacy policy.

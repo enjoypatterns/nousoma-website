@@ -1,0 +1,35 @@
+---
+# The posts shown in the Nousoma app's Blog tab: only those with `app: true` in their front matter, newest first.
+# `html` is the post's body as the site renders it; the app draws it natively (headings, paragraphs, lists,
+# callouts, figures). Anything it can't draw, like an inline SVG diagram, links to the post on the site instead.
+# Optional per post: `app_task` (a task name, e.g. breathing; adds "Try it now") and `app_min_version` (e.g. "1.1";
+# older app versions leave the post out). A post's own `image:` is sent; the site-wide default isn't.
+# See .claude/seo-blog-post.md.
+layout: null
+sitemap: false
+permalink: /app-feed.json
+---
+{%- assign app_posts = site.posts | where: "app", true -%}
+{
+  "version": 1,
+  "posts": [
+    {%- for post in app_posts limit: 50 %}
+    {
+      "id": {{ post.url | jsonify }},
+      "title": {{ post.title | jsonify }},
+      "summary": {{ post.description | strip | jsonify }},
+      "url": {{ post.url | absolute_url | jsonify }},
+      "date": {{ post.date | date_to_xmlschema | jsonify }},
+      "tags": {{ post.tags | jsonify }},
+      {%- if post.image.path and post.image.path != site.defaults[2].values.image.path %}
+      "image": {{ post.image.path | absolute_url | jsonify }},
+      "imageAlt": {{ post.image.alt | jsonify }},
+      {%- endif %}
+      "task": {{ post.app_task | jsonify }},
+      "readingMinutes": {{ post.content | strip_html | number_of_words | divided_by: 200 | plus: 1 }},
+      "html": {{ post.content | jsonify }},
+      "minAppVersion": {{ post.app_min_version | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
