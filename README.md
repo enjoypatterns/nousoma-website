@@ -2,7 +2,7 @@
 
 Promotional site and blog for **Nousoma**, the app blocker and routine builder for body and mind on iPhone
 (the app's code still calls it Gymnie). Built with Jekyll for GitHub Pages, modelled on the
-Hedgehog Bits site. No cookies, analytics, third-party requests or JavaScript.
+Hedgehog Bits site. No cookies. The only JavaScript is Umami's cookieless page-view counter (`umami_website_id` in `_config.yml`, production builds only).
 
 ## Design
 

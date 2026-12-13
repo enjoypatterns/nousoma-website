@@ -3,12 +3,16 @@
 <meta name="color-scheme" content="light dark">
 {%- comment -%}
   GitHub Pages can't send security headers, so the policy is set here instead.
-  The site loads nothing from other origins and runs no JavaScript. The JSON-LD
-  blocks are data, not scripts, so default-src 'none' doesn't affect them.
-  connect-src 'self' only lets audit tools such as Lighthouse fetch robots.txt.
+  The only JavaScript is Umami's cookieless page-view counter: its script comes
+  from cloud.umami.is and it reports to gateway.umami.is. Nothing else is loaded
+  from other origins. The JSON-LD blocks are data, not scripts.
+  connect-src 'self' also lets audit tools such as Lighthouse fetch robots.txt.
   Styles live in assets/css/main.css: no inline style attributes or <style> blocks.
 {%- endcomment %}
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://cloud.umami.is; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+{%- if site.umami_website_id != "" and jekyll.environment == "production" %}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umami_website_id }}" data-domains="nousoma.app"></script>
+{%- endif %}
 <meta name="referrer" content="no-referrer">
 <meta name="format-detection" content="telephone=no">
 {%- if site.app_store_id and site.app_store_id != "" %}

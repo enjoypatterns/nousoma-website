@@ -7,7 +7,7 @@ lead: >-
   Nousoma is built to work without collecting anything about you. The only
   thing we receive is anonymous usage data, and you can turn that off.
 permalink: /privacy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 ## What stays on your iPhone
@@ -45,7 +45,7 @@ Purchases are handled by Apple; we never see your payment details. If you use Ga
 
 ## This website
 
-This website sets no cookies and runs no analytics or third-party scripts. It's hosted on GitHub Pages, which, like any web host, may keep standard server logs.
+This website sets no cookies. It counts visits with [Umami](https://umami.is), a privacy-focused analytics service. For each page view Umami records the page, the site you came from, and your browser, operating system, device type and country. It works out the country from your connection but doesn't store your IP address, and it can't follow you across other sites. The website is hosted on GitHub Pages, which, like any web host, may keep standard server logs.
 
 ## Changes and contact
 

@@ -26,6 +26,10 @@ app_store_id: ""
 # Shown in the footer and on the privacy, terms and support pages. Empty hides it.
 contact_email: "hi@nousoma.app"
 
+# Umami Cloud website ID for cookieless page-view counts. Only added to production builds
+# (GitHub Actions), so local previews are never counted. Empty turns it off.
+umami_website_id: "9b5482f9-4430-424b-a8b0-db08db7d33fc"
+
 author:
   name: Nousoma
   type: Organization
