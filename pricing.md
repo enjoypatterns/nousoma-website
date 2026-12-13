@@ -8,6 +8,9 @@ lead: >-
   Try everything free for a week. If it helps, pay once and keep it. No
   subscription.
 permalink: /pricing/
+# Hidden until the final pricing is decided: delete this line, and restore the links and mentions
+# removed in the "Hide pricing" commit (git log --grep 'Hide pricing').
+published: false
 last_modified_at: 2026-12-12
 faq:
   - q: "Does the free trial turn into a subscription?"

@@ -32,7 +32,8 @@ Read by the `seo-blog-post` skill. Facts here override the skill's general guida
     (for up to an hour). Either way the only other way out is turning the alarm off. Exercise steps can't be skipped.
   - Routine builder path: Practice › Routines › Manage › + › Build your own (or From a template). Alarms:
     Schedule › Alarms › Add an alarm. "Unlock with" options are shared by all "Unlock with a task" locks.
-  - Price: 7-day free trial, then Lifetime one-off. No subscription. No free tier: after the trial the app is view-only and locks pause.
+  - Price: NOT DECIDED (2026-12-13). Pricing is hidden on the site: never mention a price, trial, Lifetime,
+    subscription or "free" in posts, and don't link /pricing/ (unpublished).
 - **Generator:** Jekyll 3.10 (GitHub Pages). Posts are `_posts/YYYY-MM-DD-slug.md`; URLs `/blog/YYYY/MM/slug/`.
 - **Front matter:**
   ```yaml

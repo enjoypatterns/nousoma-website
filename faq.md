@@ -1,9 +1,9 @@
 ---
-title: "Nousoma FAQ: app locks, privacy and pricing"
+title: "Nousoma FAQ: app locks, privacy and the rep counter"
 heading: Frequently asked questions
 eyebrow: FAQ
 description: >-
-  Answers about Nousoma: app locks and emergency unlocks, how the camera counts reps, privacy, Apple Health, Apple Watch, pricing and the free trial.
+  Answers about Nousoma: app locks and emergency unlocks, how the camera counts reps, privacy, Apple Health and Apple Watch.
 permalink: /faq/
 last_modified_at: 2026-12-12
 faq:
@@ -29,10 +29,6 @@ faq:
     a: "Yes. Workouts, mindful minutes and mood check-ins can be saved to Apple Health, and steps and sleep read from it. There's an Apple Watch app, and widgets for the Home and Lock Screens."
   - q: "Which iPhones does it run on?"
     a: "Any iPhone with iOS 26 or later. *Explain it back* and journal follow-up questions need an iPhone with Apple Intelligence; everything else works without it."
-  - q: "How much does it cost?"
-    a: "It's free to download with a 7-day free trial of everything. After that, Lifetime is a one-off purchase. There's no subscription and nothing charges automatically. [Pricing](/pricing/)."
-  - q: "What happens when my trial ends?"
-    a: "The app becomes view-only, and routines and app locks pause, so you're never stuck behind a lock. Your progress and data stay, and come back to life if you buy Lifetime."
   - q: "Is Nousoma medical advice?"
     a: "No. It suggests short exercises and breathing patterns to help you build better habits. Stop if anything hurts or you feel dizzy, and check with a doctor first if you have a health condition."
 ---

@@ -17,7 +17,7 @@ redirect_from: /contact/
 
 ## Ask a question
 
-The [FAQ]({{ '/faq/' | relative_url }}) answers the common ones, such as how app locks and emergency unlocks work, how the camera counts reps, and what the free trial includes. If your answer isn't there, write to us.
+The [FAQ]({{ '/faq/' | relative_url }}) answers the common ones, such as how app locks and emergency unlocks work and how the camera counts reps. If your answer isn't there, write to us.
 
 <p><a class="button button-secondary" href="mailto:{{ site.contact_email }}?subject=Question%3A%20">Email a question</a></p>
 
@@ -40,7 +40,7 @@ Tell us what you did, what you expected and what happened instead. If you can, i
 
 ## Purchases and refunds
 
-Payments go through Apple. If Lifetime is missing on a new iPhone, tap *Restore purchases* in *Me → Settings*, using the same Apple Account you bought it with. Apple handles refunds, so request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). For anything else about a purchase, email us.
+Payments go through Apple. If a purchase is missing on a new iPhone, tap *Restore purchases* in *Me → Settings*, using the same Apple Account you bought it with. Apple handles refunds, so request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). For anything else about a purchase, email us.
 
 ## Keep your data private
 

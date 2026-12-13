@@ -32,7 +32,8 @@ Edit `_config.yml`:
 - `app_store_url` and `app_store_id`: empty until the app is live. While empty, buttons read
   "Coming soon to the App Store", there's no Smart App Banner and no `downloadUrl` in the structured data.
 - `contact_email`: `hi@nousoma.app`, forwarded by Cloudflare Email Routing. Used on `/support/` (the app's Settings → Support link; `/contact/` redirects there), in the footer, and on the privacy and terms pages. Empty hides it.
-- `app.lifetime_price` / `lifetime_display`: £14.99, as in `docs/appstore.md`. Change both if the price test changes it.
+- Pricing is hidden until the final price is decided: `/pricing/` is unpublished and no page, structured data or
+  llms file mentions a price, trial or Lifetime. `app.lifetime_price` / `lifetime_display` are unused until then.
 - The privacy policy and terms are the app's drafts (`docs/site/` in the app repo), rewritten for the
   site. The terms were marked "to be reviewed by a lawyer before launch": do that before going live, and
   point the app's `LegalLinks` at `/privacy/` and `/terms/`.
@@ -62,10 +63,10 @@ python3 -m http.server 4010 --bind 127.0.0.1 --directory _site
 ## SEO and AI agents
 
 - **One page per search intent:** `/app-blocker/`, `/camera-rep-counter/`, `/brain-training/`,
-  `/breathing-and-focus/` (layout `landing`), plus `/features/`, `/pricing/` and `/faq/`. Each has its own
+  `/breathing-and-focus/` (layout `landing`), plus `/features/` and `/faq/` (`/pricing/` is hidden for now). Each has its own
   title, description, h1, internal links to the others and a short FAQ.
 - `jekyll-seo-tag`: titles, descriptions, canonical URLs, Open Graph and Twitter cards, WebSite/BlogPosting JSON-LD.
-- `_includes/structured-data.html`: `Organization`, `MobileApplication` (with both offers and a feature list),
+- `_includes/structured-data.html`: `Organization`, `MobileApplication` (with a feature list; no offers while pricing is hidden),
   `BreadcrumbList`, and `FAQPage` on any page with a `faq:` list in its front matter. The same list renders the
   visible questions (`_includes/faq-list.html`), so the two can't drift.
 - `sitemap.xml`, `feed.xml`, `robots.txt` (welcomes search and AI crawlers), `llms.txt` and `llms-full.txt` (source `zz-llms-full.txt`, named so it renders last)

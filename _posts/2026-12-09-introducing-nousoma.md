@@ -24,7 +24,6 @@ Nousoma is our answer. It helps your phone work for you again, not against you: 
 - **A routine builder.** Chain tasks into a short routine, with rests, and give it a reminder or a wake-up alarm.
 - **Short tasks for body, mind and calm.** Push-ups and squats counted by your camera, a short read with a quiz, mental math, chess puzzles, flashcards, breathing, a focus timer and a journal.
 - **Private.** No account, no ads, no Nousoma server. The camera counts reps on your iPhone and never records.
-- **Pay once.** A week free, then a single Lifetime purchase. No subscription.
 
 ## Why "Nousoma"
 
@@ -55,14 +54,10 @@ Each lock has its own rules. Social apps could be **fully locked** once 30 minut
 - **It doesn't make health claims.** Nousoma helps you build better habits. It won't "reverse brain rot", and it isn't medical advice.
 - **It doesn't record you.** Camera frames are processed in memory, on your iPhone, and thrown away. Nothing is saved or uploaded.
 - **It doesn't need an account.** There's no sign-up and no Nousoma server. Your data stays on your phone, or in your own iCloud if you turn on sync.
-- **It doesn't trap you.** Task-unlock locks always have an emergency unlock. And if your trial ends without a purchase, every lock pauses.
+- **It doesn't trap you.** Task-unlock locks always have an emergency unlock.
 
 The only thing we receive is anonymous usage data, like "a squat session was finished", so we know which features help. It never includes what you write, your health data or which apps you lock, and one switch in Settings turns it off. The [privacy policy]({{ '/privacy/' | relative_url }}) has the details.
 
 ## Who it's for
 
 Nousoma is for anyone who'd like their phone to nudge them towards a better use of five minutes: people who want to move more during a desk day, read something worth remembering, or stop opening the same app forty times a day. It's for adults who want a coach, not a cartoon: calm colours, no mascot and no shouting.
-
-## Price
-
-Nousoma is free to download, with a seven-day trial of everything. After that, Lifetime is a single payment, with Family Sharing. Nothing renews and nothing charges automatically. See [pricing]({{ '/pricing/' | relative_url }}).

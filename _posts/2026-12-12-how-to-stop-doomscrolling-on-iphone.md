@@ -74,4 +74,4 @@ For the apps you know you can't bargain with, a lock can be **fully locked** ins
 
 Feeds are built by large teams whose job is to keep you scrolling, so losing time to them says little about your willpower. The aim is to use your phone on purpose more often than by reflex.
 
-Start with one app, one lock and one small task. If you'd like to try the task approach, [Nousoma]({{ '/' | relative_url }}) is free for a week.
+Start with one app, one lock and one small task. If you'd like to try the task approach, [Nousoma]({{ '/' | relative_url }}) is built around it.

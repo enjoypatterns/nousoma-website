@@ -4,8 +4,6 @@ description: >-
   How Nousoma's camera rep counter works: on-device body-pose detection that
   records nothing, where to put your phone, and which reps count.
 tags: [body, how it works, privacy]
-app: true
-app_task: squats
 image:
   path: /assets/blog/push-ups-counted-by-phone-camera-social.jpg
   width: 1200

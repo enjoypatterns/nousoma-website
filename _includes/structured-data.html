@@ -36,10 +36,6 @@
       "downloadUrl": "{{ site.app_store_url }}",
       "installUrl": "{{ site.app_store_url }}",
       {%- endif %}
-      "offers": [
-        { "@type": "Offer", "name": "Free download with a {{ site.app.trial_days }}-day free trial", "price": "{{ site.app.price }}", "priceCurrency": "{{ site.app.lifetime_currency }}", "category": "free" },
-        { "@type": "Offer", "name": "{{ site.app.name }} Lifetime (one-off purchase)", "price": "{{ site.app.lifetime_price }}", "priceCurrency": "{{ site.app.lifetime_currency }}" }
-      ],
       "featureList": [
         "Locks distracting apps with Screen Time until you finish a short task",
         "Two kinds of lock: unlock with a task, or fully locked after a daily allowance",

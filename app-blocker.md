@@ -68,7 +68,7 @@ Nousoma puts something useful in the way instead. A short task is long enough to
 - **Unlock with a routine.** Make the price of an app your morning stretch, start to finish.
 - **Days within limits.** Next to your streak, Nousoma keeps a record of the days you stayed inside your free time without an emergency unlock.
 
-<div class="callout"><p><strong>Nobody gets locked out of their own phone.</strong> If your trial ends without a purchase, routines and app locks pause. Calls, messages and the apps you didn't choose are never touched.</p></div>
+<div class="callout"><p><strong>Nobody gets locked out of their own phone.</strong> Calls, messages and the apps you didn't choose are never touched.</p></div>
 
 ## What you can do to unlock
 

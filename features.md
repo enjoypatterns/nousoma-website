@@ -99,5 +99,5 @@ Every camera exercise starts with a looping demo of the movement. Video is proce
 ## Not in Nousoma
 
 <ul class="chip-list">
-  <li>No account</li><li>No ads</li><li>No tracking</li><li>No video recording</li><li>No Nousoma server</li><li>No subscription</li><li>No synthetic voice</li>
+  <li>No account</li><li>No ads</li><li>No tracking</li><li>No video recording</li><li>No Nousoma server</li><li>No synthetic voice</li>
 </ul>

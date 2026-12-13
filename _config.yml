@@ -44,7 +44,7 @@ app:
   platform: iPhone
   os_requirement: iOS 26 or later
   category: Health & Fitness
-  # Free download with a 7-day free trial, then a one-off Lifetime purchase. No subscription.
+  # Pricing is hidden on the site until it's final (pricing.md is unpublished); these values are unused for now.
   price: "0"
   trial_days: 7
   lifetime_price: "14.99"

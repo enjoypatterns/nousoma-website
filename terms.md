@@ -14,7 +14,7 @@ Nousoma suggests short exercises and breathing patterns. It is not medical advic
 
 ## Purchases
 
-The {{ site.app.trial_days }}-day trial is free and does not renew or charge automatically. Lifetime is a one-off purchase handled by Apple under Apple's terms ([Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)). Refunds are handled by Apple.
+Any purchase in Nousoma is handled by Apple under Apple's terms ([Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)). Refunds are handled by Apple.
 
 ## Content
 
@@ -22,7 +22,7 @@ Articles are adapted from Wikipedia and licensed under [CC BY-SA 4.0](https://cr
 
 ## Screen Time
 
-App locking is a self-control tool that you set up yourself, for your own apps. Locks set to *Unlock with a task* always offer an emergency unlock. Locks set to *Fully locked* don't; you can turn them off in Nousoma at any time. If your trial ends without a purchase, app locks pause.
+App locking is a self-control tool that you set up yourself, for your own apps. Locks set to *Unlock with a task* always offer an emergency unlock. Locks set to *Fully locked* don't; you can turn them off in Nousoma at any time.
 
 ## Contact
 

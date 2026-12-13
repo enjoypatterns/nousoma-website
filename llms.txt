@@ -19,7 +19,6 @@ Key facts:
 - Routines, reminders, and wake-up alarms (AlarmKit) that keep ringing until the routine is finished.
 - Progress: Soma (body) and Nous (mind) daily meters, XP, levels, streaks with freezes, Game Center achievements and leaderboards, weekly recap.
 - Privacy: no account, no ads, no tracking, no Nousoma server. Optional sync through the user's own private iCloud database. Anonymous usage events via Aptabase (EU), can be turned off; never includes writing, health data or locked apps.
-- Price: free download with a {{ site.app.trial_days }}-day free trial; then Lifetime, a one-off purchase ({{ site.app.lifetime_display }} in the UK), with Family Sharing. No subscription. After the trial the app is view-only and locks pause.
 {%- if site.app_store_url != "" %}
 - Availability: [App Store]({{ site.app_store_url }}).
 {%- else %}
@@ -34,7 +33,6 @@ Key facts:
 - [Camera rep counter]({{ '/camera-rep-counter/' | absolute_url }}): exercises counted by the camera
 - [Brain training]({{ '/brain-training/' | absolute_url }}): reads, quizzes, games, chess and flashcards
 - [Breathing and focus]({{ '/breathing-and-focus/' | absolute_url }}): breathing patterns and evidence, focus timer, journal
-- [Pricing]({{ '/pricing/' | absolute_url }}): free trial and Lifetime
 - [FAQ]({{ '/faq/' | absolute_url }}): common questions
 - [Contact and support]({{ '/support/' | absolute_url }}): email {{ site.contact_email }} with questions, feature ideas or bug reports
 - [Privacy policy]({{ '/privacy/' | absolute_url }})

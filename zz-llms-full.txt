@@ -13,7 +13,7 @@ sitemap: false
 
 > {{ site.description | strip }}
 
-{%- assign paths = "/features/,/app-blocker/,/camera-rep-counter/,/brain-training/,/breathing-and-focus/,/pricing/,/privacy/" | split: "," %}
+{%- assign paths = "/features/,/app-blocker/,/camera-rep-counter/,/brain-training/,/breathing-and-focus/,/privacy/" | split: "," %}
 {%- for path in paths %}
 {%- assign p = site.pages | where: "url", path | first %}
 
