@@ -4,11 +4,20 @@ description: >-
   How to stop doomscrolling on iPhone: set up Screen Time App Limits well, see
   why one tap undoes them, and how a short task to unlock helps.
 tags: [screen time, habits, how-to]
+image:
+  path: /assets/blog/stepping-away-from-the-endless-feed-social.jpg
+  width: 1200
+  height: 630
+  alt: "Watercolour illustration of a man stretching by a sunlit window, away from a phone on the sofa that spills a long ribbon of paper across the floor like an endless feed."
 ---
 
 You open an app to check one thing. Twenty minutes later you're still there, and you can't remember what you came for. That's doomscrolling, and most of us know the feeling.
 
 iPhone's Screen Time tools can help you stop doomscrolling, and they're worth setting up. They also have a weakness that's easy to miss: one tap undoes them.
+
+<figure>
+  <img src="{{ '/assets/blog/stepping-away-from-the-endless-feed.webp' | relative_url }}" width="1344" height="756" alt="Watercolour illustration of a man who has stepped away from doomscrolling on his iPhone to stretch by a sunlit window. On the sofa behind him, his phone spills a long, curling ribbon of paper across the floor, like an endless feed.">
+</figure>
 
 ## The short version
 

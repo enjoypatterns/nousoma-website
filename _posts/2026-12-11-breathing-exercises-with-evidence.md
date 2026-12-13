@@ -4,11 +4,22 @@ description: >-
   Which breathing exercises have evidence behind them: resonance breathing,
   cyclic sighing, box breathing and 4-7-8, and why Nousoma leaves out Wim Hof.
 tags: [calm, breathing, research]
+app: true
+app_task: breathing
+image:
+  path: /assets/blog/slow-breathing-by-the-window-social.jpg
+  width: 1200
+  height: 630
+  alt: "Watercolour illustration of a woman breathing slowly in an armchair by a window, eyes closed, with soft rings of gold and lavender widening around her."
 ---
 
 There are dozens of named breathing exercises, and most come with big promises. When we added breathing to Nousoma, we set one rule: a pattern goes in only if a study backs a specific benefit, and the app says what that study found, right on the start screen.
 
 Four patterns made it, and a few popular ones didn't.
+
+<figure>
+  <img src="{{ '/assets/blog/slow-breathing-by-the-window.webp' | relative_url }}" width="1344" height="756" alt="Watercolour illustration of a woman sitting in an armchair by a window with her eyes closed and a hand on her belly, breathing slowly. Soft rings of gold and lavender widen around her, and a cup of tea, papers and a notebook sit on the table beside her.">
+</figure>
 
 ## The short version
 

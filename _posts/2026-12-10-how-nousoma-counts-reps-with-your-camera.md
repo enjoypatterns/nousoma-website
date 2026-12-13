@@ -4,11 +4,22 @@ description: >-
   How Nousoma's camera rep counter works: on-device body-pose detection that
   records nothing, where to put your phone, and which reps count.
 tags: [body, how it works, privacy]
+app: true
+app_task: squats
+image:
+  path: /assets/blog/push-ups-counted-by-phone-camera-social.jpg
+  width: 1200
+  height: 630
+  alt: "Watercolour illustration of a man doing a push-up on a rug in his living room, facing a phone propped against a mug, with soft dots of colour marking his joints."
 ---
 
 Every app that lets you unlock your phone with exercise has the same weak spot: if you can type "10" and tap Done, the squats are optional. So Nousoma doesn't have a "count it myself" button. Reps and holds are counted by the camera, or not at all.
 
 That only works if the counting is fair, private and forgiving of small rooms.
+
+<figure>
+  <img src="{{ '/assets/blog/push-ups-counted-by-phone-camera.webp' | relative_url }}" width="1344" height="756" alt="Watercolour illustration of a man doing a push-up on a rug in his living room, facing a phone propped against a mug on the floor. Soft lavender dots mark his shoulder, elbow, wrist, hip and knee, the joints the camera follows.">
+</figure>
 
 ## The short version
 

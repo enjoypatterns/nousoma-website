@@ -8,7 +8,8 @@ description: >-
 {%- comment -%}
   Paginated by jekyll-paginate (see paginate in _config.yml). No permalink here:
   the paginator needs this file to live at blog/index.html.
-  Previews use the post's page image (the .webp next to its -social.jpg), and
+  The newest post on page 1 is shown as a wide featured card; the rest sit in a
+  two-column grid. Previews use the post's page image (the .webp next to its -social.jpg), and
   only for images in /assets/blog/, so posts without their own illustration,
   which inherit the site-wide default, show text only.
 {%- endcomment -%}
@@ -18,21 +19,22 @@ description: >-
     <h1>Notes on habits, movement and focus</h1>
     <p class="lead">Practical, evidence-minded notes on screen time, short workouts, learning and calm, and how Nousoma works.</p>
   </header>
-  <ul class="post-list">
+  <ul class="post-list blog-grid">
     {%- for post in paginator.posts %}
     {%- assign thumb = nil -%}
     {%- if post.image.path and post.image.path contains '/assets/blog/' -%}
       {%- assign webp = post.image.path | replace: '-social.jpg', '.webp' -%}
       {%- assign webp_file = site.static_files | where: "path", webp | first -%}
       {%- if webp_file -%}{%- assign thumb = webp -%}{%- else -%}{%- assign thumb = post.image.path -%}{%- endif -%}
-    {%- endif %}
-    <li>
-      <a class="card{% if thumb %} has-thumb{% endif %}" href="{{ post.url | relative_url }}">
+    {%- endif -%}
+    {%- assign words = post.content | strip_html | number_of_words %}
+    <li{% if forloop.first and paginator.page == 1 %} class="featured"{% endif %}>
+      <a class="card post-card{% if thumb %} has-thumb{% endif %}" href="{{ post.url | relative_url }}">
         {%- if thumb %}
-        <img class="post-thumb" src="{{ thumb | relative_url }}" width="480" height="270" alt="" loading="{% if forloop.index > 2 %}lazy{% else %}eager{% endif %}" decoding="async">
+        <img class="post-thumb" src="{{ thumb | relative_url }}" width="1344" height="756" alt="" loading="{% if forloop.index > 3 %}lazy{% else %}eager{% endif %}" decoding="async">
         {%- endif %}
-        <div>
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+        <div class="post-card-body">
+          <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time> &middot; {{ words | divided_by: 200 | plus: 1 }} min read</p>
           <h2>{{ post.title }}</h2>
           <p class="muted">{{ post.description }}</p>
         </div>

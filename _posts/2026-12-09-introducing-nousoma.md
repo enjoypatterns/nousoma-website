@@ -3,11 +3,20 @@ title: "Introducing Nousoma: make your phone work for you again"
 description: >-
   Nousoma is an iPhone app blocker that unlocks your apps after a short task for your body or mind. What it does, who it's for and why it's built this way.
 tags: [nousoma, habits, screen time]
+image:
+  path: /assets/blog/evening-squats-instead-of-scrolling-social.jpg
+  width: 1200
+  height: 630
+  alt: "Watercolour illustration of a woman doing a squat on a rug in her living room in the evening, lit by a reading lamp, with her phone propped against a stack of books."
 ---
 
 Most of us don't need another app telling us how much time we spend on our phones. Screen Time already does that, every Sunday, and we already know. What we need is a reason to put the phone down that's better than willpower at eleven at night.
 
 Nousoma is our answer. It helps your phone work for you again, not against you: less mindless scrolling, more of what keeps your body and mind sharp. It has two main tools. App locks keep the apps that eat your day closed until you've done something good for yourself, and the routine builder turns a few exercises into a short routine that fits your day.
+
+<figure>
+  <img src="{{ '/assets/blog/evening-squats-instead-of-scrolling.webp' | relative_url }}" width="1344" height="756" alt="Watercolour illustration of a woman doing a squat on a rug in front of her sofa in the evening. A reading lamp lights one side of the room and the window shows a lavender dusk. Her phone is propped against a small stack of books on the rug.">
+</figure>
 
 ## The short version
 
