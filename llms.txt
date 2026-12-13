@@ -16,7 +16,7 @@ Key facts:
 - Body (camera-counted with Apple Vision body pose, on the device; video never recorded, saved or uploaded): push-ups, squats, lunges, jumping jacks, high knees; plank and wall sit timed. Also stretch routine, interval timer (Tabata, EMOM, custom), steps, and "Answer with squats".
 - Mind: read and quiz (short articles adapted from Wikipedia, CC BY-SA 4.0; five questions, four to pass), adaptive mental math (five levels), memory sequence, Stroop, Schulte table, chess puzzles (about 2,000 from the Lichess database, CC0), FSRS-5 flashcards with Anki .apkg import, Explain it back (Apple's on-device model).
 - Calm: breathing (resonance, cyclic sighing, box, 4-7-8, each with its evidence), Pomodoro focus timer that can lock apps (Live Activity), journal with on-device follow-up questions and mood check-ins saved to Apple Health.
-- Routines, reminders, and wake-up alarms (AlarmKit) that ring again until the routine is started.
+- Routines, reminders, and wake-up alarms (AlarmKit) that keep ringing until the routine is finished.
 - Progress: Soma (body) and Nous (mind) daily meters, XP, levels, streaks with freezes, Game Center achievements and leaderboards, weekly recap.
 - Privacy: no account, no ads, no tracking, no Nousoma server. Optional sync through the user's own private iCloud database. Anonymous usage events via Aptabase (EU), can be turned off; never includes writing, health data or locked apps.
 - Price: free download with a {{ site.app.trial_days }}-day free trial; then Lifetime, a one-off purchase ({{ site.app.lifetime_display }} in the UK), with Family Sharing. No subscription. After the trial the app is view-only and locks pause.

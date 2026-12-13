@@ -57,7 +57,7 @@ For the apps you know you can't bargain with, a lock can be **fully locked** ins
 
 - **Move the app off your Home Screen.** Put it in the App Library so opening it takes a search.
 - **Turn off its notifications.** Most "quick checks" start with a badge or a banner.
-- **Charge your phone outside the bedroom.** A cheap alarm clock removes the first scroll of the day. If you use your phone as an alarm, [Nousoma's wake-up alarm]({{ '/features/' | relative_url }}) keeps ringing until you start your morning routine.
+- **Charge your phone outside the bedroom.** A cheap alarm clock removes the first scroll of the day. If you use your phone as an alarm, [Nousoma's wake-up alarm]({{ '/features/' | relative_url }}#routines) keeps ringing until you finish your morning routine.{% include post-link.html slug="5-minute-morning-routine" prefix=" Here's " text="a 5-minute morning routine" suffix=" to put on it." %}
 - **Use Downtime** (Settings › Screen Time › Downtime) for hours when only the apps you allow are available.
 - **Fill the gap with something short.** If the scroll fills a quiet moment, put something else there. A three-minute [read with a quiz]({{ '/brain-training/' | relative_url }}) scratches the same itch for something new.
 

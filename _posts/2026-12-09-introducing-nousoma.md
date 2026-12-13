@@ -37,7 +37,7 @@ Each lock has its own rules. Social apps could be **fully locked** once 30 minut
 
 **Calm.** Four breathing patterns, each with the research behind it on the label, a focus timer that can lock apps while you work, and a journal that asks one good question. See [breathing and focus]({{ '/breathing-and-focus/' | relative_url }}).
 
-**Your day.** Routines that chain tasks together, reminders, and a wake-up alarm that keeps ringing until you start your morning routine.
+**Your day.** Routines that chain tasks together, reminders, and a wake-up alarm that keeps ringing until you finish your morning routine.
 
 **Progress.** XP, levels, streaks with freezes for bad days, Game Center achievements and a weekly recap. And, next to your streak, a record of the days you stayed within your limits.
 

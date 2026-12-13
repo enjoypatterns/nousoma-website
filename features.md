@@ -36,7 +36,7 @@ Built on Apple's Screen Time, for locking your own apps. [More about app locks](
 
 - **Routine builder:** pick steps for body, mind and calm, set a target for each, reorder them and add rests between them. Start from a ready-made routine or build your own.
 - **Reminders** on the days and at the times you choose, opening straight into the routine or task.
-- **Wake-up alarms** that ring again until you start your morning routine. Choose from five original tones, or use a clip of any unprotected audio file from Files.
+- **Wake-up alarms** that keep ringing until you finish your morning routine. Choose from five original tones, or use a clip of any unprotected audio file from Files.
 - **The key to a lock:** a routine can be the way to unlock your locked apps.
 
 ## Body {#body}

@@ -272,6 +272,7 @@ strong { font-weight: 600; }
 .prose th, .prose td { border-bottom: 1px solid var(--border); padding: 11px 14px 11px 0; text-align: left; vertical-align: top; }
 .prose th { font-weight: 600; }
 .prose figure { margin: 1.8em 0; }
+.prose figure img { border-radius: var(--radius-lg); }
 .prose figcaption { margin-top: 10px; font-size: .95rem; color: var(--muted); }
 .prose blockquote { margin: 1.5em 0; padding: 4px 20px; border-left: 3px solid var(--nous); color: var(--muted); }
 .prose hr { border: 0; border-top: 1px solid var(--border); margin: 2.5em 0; }
