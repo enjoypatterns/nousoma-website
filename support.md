@@ -32,7 +32,7 @@ Tell us what you were trying to do and where Nousoma got in the way. The reason 
 Tell us what you did, what you expected and what happened instead. If you can, include:
 
 - your iPhone model and iOS version (*Settings → General → About*)
-- the Nousoma version (in the app: *Me → Settings → About → Version*)
+- the Nousoma version (in the app: *Today → Settings (the gear, top right) → About → Version*)
 - for an app lock: whether it was set to *Unlock with a task* or *Fully locked*
 - for rep counting: the exercise, and where your phone was and how far away you stood
 
@@ -40,7 +40,7 @@ Tell us what you did, what you expected and what happened instead. If you can, i
 
 ## Purchases and refunds
 
-Payments go through Apple. If a purchase is missing on a new iPhone, tap *Restore purchases* in *Me → Settings*, using the same Apple Account you bought it with. Apple handles refunds, so request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). For anything else about a purchase, email us.
+Payments go through Apple. If a purchase is missing on a new iPhone, tap *Restore purchases* in *Today → Settings* (the gear, top right), using the same Apple Account you bought it with. Apple handles refunds, so request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). For anything else about a purchase, email us.
 
 ## Keep your data private
 
