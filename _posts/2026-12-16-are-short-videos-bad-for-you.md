@@ -4,6 +4,7 @@ description: >-
   Are short videos bad for you? Studies tie heavy use to memory slips, later nights and poorer attention. Here's what they found, and what nobody has proved.
 tags: [screen time, habits, research]
 app: true
+app_action: limitApps
 image:
   path: /assets/blog/scrolling-short-videos-instead-of-reading-social.jpg
   width: 1200

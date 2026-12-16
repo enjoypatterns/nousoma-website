@@ -2,8 +2,9 @@
 # The posts shown in the Nousoma app's Blog tab: only those with `app: true` in their front matter, newest first.
 # `html` is the post's body as the site renders it; the app draws it natively (headings, paragraphs, lists,
 # callouts, figures). Anything it can't draw, like an inline SVG diagram, links to the post on the site instead.
-# Optional per post: `app_task` (a task name, e.g. breathing; adds "Try it now") and `app_min_version` (e.g. "1.1";
-# older app versions leave the post out). A post's own `image:` is sent; the site-wide default isn't.
+# Optional per post: a call to action, either `app_task` (a task name, e.g. breathing; adds "Try it now") or
+# `app_action` (buildRoutine: "Build a routine"; limitApps: "Set a daily time limit"), and `app_min_version` (e.g. "1.1";
+# older app versions leave the post out). App versions that don't know an action show no button. A post's own `image:` is sent; the site-wide default isn't.
 # See .claude/seo-blog-post.md.
 layout: null
 sitemap: false
@@ -26,6 +27,7 @@ permalink: /app-feed.json
       "imageAlt": {{ post.image.alt | jsonify }},
       {%- endif %}
       "task": {{ post.app_task | jsonify }},
+      "action": {{ post.app_action | jsonify }},
       "readingMinutes": {{ post.content | strip_html | number_of_words | divided_by: 200 | plus: 1 }},
       "html": {{ post.content | jsonify }},
       "minAppVersion": {{ post.app_min_version | jsonify }}

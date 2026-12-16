@@ -5,6 +5,7 @@ description: >-
   squats, mental math and a minute of breathing, and an alarm that waits for it.
 tags: [habits, body, how-to]
 app: true
+app_action: buildRoutine
 image:
   path: /assets/blog/morning-push-ups-before-phone-social.jpg
   width: 1200

@@ -45,8 +45,15 @@ Read by the `seo-blog-post` skill. Facts here override the skill's general guida
   Optional `image:` (path, width 1200, height 630, alt) for a post's own social preview; otherwise
   `og-image.png`. `jekyll-seo-tag` makes the meta tags; don't add them by hand.
 - **In the app (opt-in):** a post also appears inside the iPhone app only when its front matter has
-  `app: true`. The seo-blog-post-humanised skill asks about this every time (step 9). Optional
-  `app_task: <task>` adds a "Try it now" button that opens that task; use only when the post is about it.
+  `app: true`. The seo-blog-post-humanised skill asks about this every time (step 9), and then asks for the post's
+  call to action: one button at the end of the post (and on its card in the Blog tab). Pick the one that matches
+  what the reader should do next, or none:
+  - `app_task: <task>`: "Try it now: <task>", starts that task. Only when the post is about that task.
+  - `app_action: buildRoutine`: "Build a routine", opens the routines and their templates (Morning wake-up,
+    Desk break...). For posts about routines and habits.
+  - `app_action: limitApps`: "Set a daily time limit", opens Schedule › App locks. For posts about screen time,
+    scrolling or particular apps.
+  Use one field, not both (`app_task` wins). App versions from before 2026-12-16 ignore `app_action`.
   Task names (exact spelling): body `pushUps`, `squats`, `jumpingJacks`, `plank`, `wallSit`, `lunges`,
   `highKnees`, `steps`, `stretchRoutine`, `intervalTimer`, `comboSquatMath`; mind `readingQuiz`, `mentalMath`,
   `memorySequence`, `stroop`, `schulte`, `flashcards`, `chessPuzzle`, `explainItBack`; calm `breathing`,
