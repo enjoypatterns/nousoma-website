@@ -11,7 +11,7 @@ image:
   alt: "Watercolour illustration of a man stretching by a sunlit window, away from a phone on the sofa that spills a long ribbon of paper across the floor like an endless feed."
 ---
 
-You open an app to check one thing. Twenty minutes later you're still there, and you can't remember what you came for. That's doomscrolling, and most of us know the feeling.
+You open an app to check one thing. Twenty minutes later you're still there, and you can't remember what you came for. That's doomscrolling, and most of us know the feeling.{% include post-link.html slug="are-short-videos-bad-for-you" prefix=" If the feed is mostly video, here's " text="what studies say short videos do to you" suffix="." %}
 
 iPhone's Screen Time tools can help you stop doomscrolling, and they're worth setting up. They also have a weakness that's easy to miss: one tap undoes them.
 
