@@ -17,8 +17,6 @@ faq:
     a: "No. The 7-day trial is free and ends on its own. Nothing renews and nothing is charged unless you choose to buy Lifetime."
   - q: "What happens when the trial ends?"
     a: "Nousoma becomes view-only: your progress, settings, data export and deletion and Restore Purchases stay available, and your routines and app locks pause, so you're never locked out of your own apps. Buy Lifetime and everything picks up where you left off."
-  - q: "Can I share Lifetime with my family?"
-    a: "Yes. Lifetime works with Family Sharing."
   - q: "How do refunds work?"
     a: "Purchases are handled by Apple, so refunds are too. You can ask for one at reportaproblem.apple.com."
 ---
@@ -44,7 +42,6 @@ faq:
     <ul class="plan-list">
       <li>Everything in the trial, for good</li>
       <li>Every future update</li>
-      <li>Family Sharing</li>
       <li>No subscription</li>
     </ul>
   </div>
