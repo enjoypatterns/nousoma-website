@@ -1,0 +1,61 @@
+{%- comment -%}
+  The breathing guide (assets/js/breathing.js). include.pattern: the exercise picked at first (an id from
+  _data/breathing.yml). Without JavaScript only the noscript note shows; the page's own steps still work.
+{%- endcomment -%}
+{%- assign picked = include.pattern | default: "resonance" -%}
+<section class="breathe" aria-label="Breathing guide" data-breathe hidden>
+  <div class="breathe-setup" data-setup>
+    <fieldset>
+      <legend>Exercise</legend>
+      <div class="breathe-options">
+        {%- for p in site.data.breathing %}
+        <label class="breathe-option">
+          <input type="radio" name="breathe-pattern" value="{{ p.id }}" data-name="{{ p.name }}" data-phases="{{ p.phases }}" data-lengths="{{ p.lengths }}" data-default="{{ p.default }}" data-hint="{{ p.hint }}"{% if p.id == picked %} checked{% endif %}>
+          <span class="breathe-option-name">{{ p.name }}</span>
+          <span class="breathe-option-tag">{{ p.tagline }}</span>
+        </label>
+        {%- endfor %}
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>How long</legend>
+      <div class="breathe-lengths" data-length-list></div>
+    </fieldset>
+    <div class="breathe-start">
+      <button type="button" class="button" data-start>Start</button>
+      <label class="breathe-sound"><input type="checkbox" data-sound checked> Soft sound at each change</label>
+    </div>
+    <p class="breathe-summary" data-summary></p>
+  </div>
+
+  <div class="breathe-run" data-run hidden>
+    <div class="breathe-circle" aria-hidden="true">
+      <div class="breathe-core" data-core></div>
+      <div class="breathe-label"><span class="breathe-phase" data-phase>Breathe in</span><span class="breathe-count" data-count></span></div>
+    </div>
+    <p class="breathe-hint" data-hint-line></p>
+    <p class="breathe-progress" data-progress></p>
+    <p class="visually-hidden" aria-live="assertive" data-live></p>
+    <div class="breathe-controls">
+      <button type="button" class="button button-secondary" data-pause>Pause</button>
+      <button type="button" class="button button-secondary" data-stop>Stop</button>
+    </div>
+  </div>
+
+  <div class="breathe-done" data-done hidden>
+    <h2 class="breathe-done-title" tabindex="-1" data-done-title>Well done</h2>
+    <p data-done-text></p>
+    <div class="breathe-controls">
+      <button type="button" class="button" data-again>Go again</button>
+      <button type="button" class="button button-secondary" data-change>Change exercise</button>
+    </div>
+    <div class="breathe-app">
+      <p><strong>Make it a habit with {{ site.app.name }}.</strong> In our iPhone app, a minute of breathing can be the key to the apps you scroll most, or a step in your morning routine.</p>
+      <div class="actions">
+        {% include app-store-button.html %}
+        <a class="button button-secondary" href="{{ '/breathing-and-focus/' | relative_url }}">Breathing in the app</a>
+      </div>
+    </div>
+  </div>
+</section>
+<noscript><p class="breathe-noscript">The guided timer needs JavaScript. The steps below work without it: count the seconds in your head.</p></noscript>

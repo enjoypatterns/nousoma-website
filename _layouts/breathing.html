@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- comment -%}
+  Breathing exercise pages: the hub (/breathing-exercises/) and one page per exercise. The guide sits in the hero,
+  so it's the first thing on a phone. Front matter: title, heading, crumb, eyebrow, lead, pattern (the exercise
+  picked at first, an id from _data/breathing.yml), optional faq; exercise pages also section_title/section_url
+  (the breadcrumb's middle step).
+{%- endcomment -%}
+<div class="landing breathe-page">
+  <header class="landing-hero breathe-hero tint-mist">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">/</span>
+        {%- if page.section_url %} <a href="{{ page.section_url | relative_url }}">{{ page.section_title }}</a> <span aria-hidden="true">/</span>{% endif %}
+        <span aria-current="page">{{ page.crumb | default: page.title }}</span></nav>
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1>{{ page.heading | default: page.title }}</h1>
+      {%- if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+      {% include breathing-tool.html pattern=page.pattern %}
+    </div>
+  </header>
+  <article class="wrap prose page landing-body">
+    {{ content }}
+    {% include faq-list.html %}
+    <nav class="related" aria-label="More breathing exercises">
+      <p class="eyebrow">More breathing exercises</p>
+      <ul class="related-list">
+        {%- for p in site.data.breathing %}
+          {%- unless page.url == p.url %}
+        <li><a href="{{ p.url | relative_url }}">{{ p.name }} &rarr;</a></li>
+          {%- endunless %}
+        {%- endfor %}
+        {%- unless page.url == "/breathing-exercises/" %}
+        <li><a href="{{ '/breathing-exercises/' | relative_url }}">All breathing exercises &rarr;</a></li>
+        {%- endunless %}
+      </ul>
+    </nav>
+    {% include app-card.html %}
+  </article>
+</div>
+<script src="{{ '/assets/js/breathing.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>

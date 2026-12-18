@@ -1,0 +1,37 @@
+# The breathing guide's exercises, in the order the chooser shows them. Same patterns and lengths as the app
+# (gymnie-app Packages/NousomaCalm/Sources/Breathing.swift and GameRules.swift): keep them in step.
+#   phases:  kind:seconds, in order. Kinds: in, top (the short second breath in), hold, out.
+#   lengths: min:<minutes>|... or breaths:<count>|...; default is one of them.
+#   hint:    kept on screen while it runs.
+- id: resonance
+  url: /breathing-exercises/resonance-breathing/
+  name: Resonance breathing
+  tagline: In 5, out 5 · the best studied
+  phases: "in:5,out:5"
+  lengths: "min:1|2|5|10"
+  default: 2
+  hint: "Follow the circle: in as it grows, out as it shrinks."
+- id: sigh
+  url: /breathing-exercises/cyclic-sighing/
+  name: Cyclic sighing
+  tagline: Double breath in, long sigh out · for mood
+  phases: "in:2,top:1,out:6"
+  lengths: "min:1|2|5|10"
+  default: 5
+  hint: "Follow the circle: in, a short top-up, then out slowly as it shrinks."
+- id: box
+  url: /breathing-exercises/box-breathing/
+  name: Box breathing
+  tagline: In 4, hold 4, out 4, hold 4 · steady
+  phases: "in:4,hold:4,out:4,hold:4"
+  lengths: "min:1|2|5|10"
+  default: 2
+  hint: "Follow the circle: in as it grows, hold while it stays, out as it shrinks."
+- id: "478"
+  url: /breathing-exercises/4-7-8-breathing/
+  name: 4-7-8 breathing
+  tagline: In 4, hold 7, out 8 · for winding down
+  phases: "in:4,hold:7,out:8"
+  lengths: "breaths:4|8"
+  default: 4
+  hint: "Follow the circle: in as it grows, hold while it stays, out as it shrinks."

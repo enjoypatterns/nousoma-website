@@ -26,12 +26,12 @@ faq:
 
 ## Breathing exercises, with the evidence on the label
 
-We only add a breathing pattern when a study backs a specific benefit, and each one says what that is. Pick a pattern on the start screen and follow the circle.
+We only add a breathing pattern when a study backs a specific benefit, and each one says what that is. Pick a pattern on the start screen and follow the circle. You can also [try all four in your browser]({{ '/breathing-exercises/' | relative_url }}), with a guided timer.
 
 | Pattern | Rhythm | What the research says |
 |---|---|---|
 | **Resonance breathing** | In 5, out 5: six breaths a minute | The best studied. A 2022 meta-analysis of 223 studies (Laborde et al.) found slow breathing like this raised heart rate variability during a session, right after it and after weeks of practice. |
-| **Cyclic sighing** | In 2, a short top-up, out 6 | In a month-long randomised trial with 111 people (Balban et al. 2023, *Cell Reports Medicine*), five minutes a day improved mood and lowered breathing rate more than mindfulness meditation. |
+| **Cyclic sighing** | In 2, a short top-up, out 6 | In a month-long randomised trial with 108 people (Balban et al. 2023, *Cell Reports Medicine*), five minutes a day improved mood and lowered breathing rate more than mindfulness meditation. |
 | **Box breathing** | In 4, hold 4, out 4, hold 4 | Slows you to about four breaths a minute. Slow breathing in general is well studied (Zaccaro et al. 2018); box breathing itself has had little direct study. |
 | **4-7-8 breathing** | In 4, hold 7, out 8 | A long breath out, popular for winding down. One small 2022 study of 43 young adults found it may improve heart rate variability and blood pressure straight after. Larger trials are missing. |
 

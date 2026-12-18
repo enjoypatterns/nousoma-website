@@ -15,7 +15,7 @@ image:
 
 There are dozens of named breathing exercises, and most come with big promises. When we added breathing to Nousoma, we set one rule: a pattern goes in only if a study backs a specific benefit, and the app says what that study found, right on the start screen.
 
-Four patterns made it, and a few popular ones didn't.
+Four patterns made it, and a few popular ones didn't. You can [try all four in your browser]({{ '/breathing-exercises/' | relative_url }}) as you read.
 
 <figure>
   <img src="{{ '/assets/blog/slow-breathing-by-the-window.webp' | relative_url }}" width="1344" height="756" alt="Watercolour illustration of a woman sitting in an armchair by a window with her eyes closed and a hand on her belly, breathing slowly. Soft rings of gold and lavender widen around her, and a cup of tea, papers and a notebook sit on the table beside her.">
@@ -45,7 +45,7 @@ That makes it the best-supported pattern in the app, which is why it's the one w
 
 **How:** breathe in through your nose for about 2 seconds, take a short second sip of air to top up your lungs, then let it out slowly through your mouth for about 6 seconds.
 
-It's the double breath your body does on its own when you sigh. In a 2023 randomised trial published in *Cell Reports Medicine*, Balban and colleagues asked 111 people to spend five minutes a day for a month on one of three breathing exercises or on mindfulness meditation. Cyclic sighing improved mood and lowered breathing rate more than meditation did.
+It's the double breath your body does on its own when you sigh. In a 2023 randomised trial published in *Cell Reports Medicine*, Balban and colleagues asked 108 people to spend five minutes a day for a month on one of three breathing exercises or on mindfulness meditation. Cyclic sighing improved mood and lowered breathing rate more than meditation did.
 
 One caution: a smaller follow-up, shown as a conference poster in 2024, didn't find the same mood effect. So the app states what the trial found, and no more.
 
