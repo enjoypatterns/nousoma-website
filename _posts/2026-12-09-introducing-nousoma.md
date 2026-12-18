@@ -60,4 +60,4 @@ The only thing we receive is anonymous usage data, like "a squat session was fin
 
 ## Who it's for
 
-Nousoma is for anyone who'd like their phone to nudge them towards a better use of five minutes: people who want to move more during a desk day, read something worth remembering, or stop opening the same app forty times a day. It's for adults who want a coach, not a cartoon: calm colours, no mascot and no shouting.
+Nousoma is for anyone who'd like their phone to nudge them towards a better use of five minutes: people who want to [move more during a desk day]({{ site.baseurl }}{% post_url 2026-12-18-exercise-snacks %}), read something worth remembering, or stop opening the same app forty times a day. It's for adults who want a coach, not a cartoon: calm colours, no mascot and no shouting.
