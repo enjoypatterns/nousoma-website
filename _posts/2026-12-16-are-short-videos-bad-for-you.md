@@ -45,7 +45,7 @@ The same team [ran a larger experiment](https://doi.org/10.1038/s44271-026-00476
 
 A [2026 study in *Management Science*](https://doi.org/10.1287/mnsc.2024.08260) followed the phones of nearly 7,000 Americans before and after they started using TikTok. Heavy users' total screen time went up by an average of 221 minutes a week, or about half an hour a day. The increase was largest late at night, and they went to bed later and slept somewhat less.
 
-This one is useful because it tracks people over time, using data from their phones instead of their own guesses. Sleep was worked out from when the phone was in use, so treat that part as an estimate.
+This one is useful because it tracks people over time, using data from their phones instead of their own guesses. Sleep was worked out from when the phone was in use, so treat that part as an estimate.{% include post-link.html slug="phone-before-bed" prefix=" There's more on " text="what using your phone before bed does to sleep" suffix=" in a separate post." %}
 
 ## Do short videos shorten your attention span?
 
