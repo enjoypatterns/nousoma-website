@@ -62,5 +62,6 @@ The first group fell asleep sooner, slept longer, rated their sleep better and f
 - **Use Downtime** (Settings › Screen Time › Downtime) so that only the apps you allow work late at night.
 - **Lock the feeds for the night.** In Nousoma, an [app lock]({{ '/app-blocker/' | relative_url }}) can run on set hours, from 10 at night until morning. Set it to **Fully locked** with no free time, and there's no task or emergency unlock to talk yourself through. The only way round is turning the lock off in Nousoma.
 - **Give the last minutes a different job.** A paper book, or four rounds of [4-7-8 breathing]({{ '/breathing-exercises/4-7-8-breathing/' | relative_url }}) in the dark. Try it once with the guided timer so you know the count.
+- **See if it works for you.** For a few weeks, note when you put the phone down and how you slept. Patterns, our private journal app, has a starting setup for [tracking mood and sleep](https://enjoypatterns.com/uses/mood-and-sleep/).
 
 <div class="callout"><p>If you've had trouble sleeping at least three nights a week for three months, and you're tired during the day, talk to a doctor. That's the usual definition of insomnia, and it can be treated.</p></div>
