@@ -19,10 +19,15 @@ baseurl: ""
 
 # The App Store listing. Leave empty until the app is live: buttons then read
 # "Coming soon to the App Store" and link nowhere.
-app_store_url: ""
+app_store_url: "https://apps.apple.com/us/app/nousoma-screen-time-blocker/id6839273682"
 # The numeric App Store ID (from the App Store URL, without "id"). Safari on iPhone
 # uses it to show Apple's Smart App Banner at the top of every page.
-app_store_id: ""
+app_store_id: "6839273682"
+# Your App Store Connect provider token: the number after "pt=" in any campaign link you generate
+# (App Store Connect › your app › Analytics › Acquisition › Campaigns › +). Once set, every App Store
+# button becomes a campaign link (web-pages, web-blog or web-breathing; see _includes/app-store-link.html).
+# Empty: buttons use app_store_url as it is.
+app_store_provider_token: "129756905"
 # Shown in the footer and on the privacy, terms and support pages. Empty hides it.
 contact_email: "hi@nousoma.app"
 

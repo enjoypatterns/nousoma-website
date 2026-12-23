@@ -31,6 +31,9 @@ Edit `_config.yml`:
 - `url`: `https://nousoma.app`, the custom domain (also in `CNAME` and in Settings → Pages).
 - `app_store_url` and `app_store_id`: empty until the app is live. While empty, buttons read
   "Coming soon to the App Store", there's no Smart App Banner and no `downloadUrl` in the structured data.
+- `app_store_provider_token`: the `pt=` number from an App Store Connect campaign link. Once set, every
+  App Store button is a campaign link: `web-pages` (home, feature pages, Smart App Banner), `web-blog`
+  (`/blog/`) or `web-breathing` (`/breathing-exercises/`). See `_includes/app-store-link.html`.
 - `contact_email`: `hi@nousoma.app`, forwarded by Cloudflare Email Routing. Used on `/support/` (the app's Settings → Support link; `/contact/` redirects there), in the footer, and on the privacy and terms pages. Empty hides it.
 - Pricing is hidden until the final price is decided: `/pricing/` is unpublished and no page, structured data or
   llms file mentions a price, trial or Lifetime. `app.lifetime_price` / `lifetime_display` are unused until then.

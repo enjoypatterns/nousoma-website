@@ -17,7 +17,11 @@
 <meta name="referrer" content="no-referrer">
 <meta name="format-detection" content="telephone=no">
 {%- if site.app_store_id and site.app_store_id != "" %}
+{%- if site.app_store_provider_token and site.app_store_provider_token != "" %}
+<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}, affiliate-data=pt={{ site.app_store_provider_token }}&amp;ct=web-pages&amp;mt=8">
+{%- else %}
 <meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">
+{%- endif %}
 {%- endif %}
 <meta name="theme-color" content="#F6F6F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">

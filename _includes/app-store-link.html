@@ -1,0 +1,21 @@
+{%- comment -%}
+  The App Store address for a download link. Once `app_store_provider_token` is set in _config.yml,
+  it becomes an App Store Connect campaign link, so Analytics › Acquisition › Campaigns shows where
+  downloads came from. Campaigns (ct): web-blog for /blog/, web-breathing for /breathing-exercises/,
+  web-pages for everything else (the home page, feature pages and the Smart App Banner).
+  Pass campaign="..." to override (30 characters at most). Pass amp=false for plain text, such as JSON.
+  Usage: {% include app-store-link.html %}
+{%- endcomment -%}
+{%- assign asl_campaign = include.campaign -%}
+{%- unless asl_campaign -%}
+  {%- assign asl_url = page.url | default: "" -%}
+  {%- if asl_url contains "/blog/" -%}{%- assign asl_campaign = "web-blog" -%}
+  {%- elsif asl_url contains "/breathing-exercises/" -%}{%- assign asl_campaign = "web-breathing" -%}
+  {%- else -%}{%- assign asl_campaign = "web-pages" -%}{%- endif -%}
+{%- endunless -%}
+{%- assign asl_amp = "&amp;" -%}{%- if include.amp == false -%}{%- assign asl_amp = "&" -%}{%- endif -%}
+{%- if site.app_store_provider_token and site.app_store_provider_token != "" and site.app_store_id != "" -%}
+https://apps.apple.com/app/apple-store/id{{ site.app_store_id }}?pt={{ site.app_store_provider_token }}{{ asl_amp }}ct={{ asl_campaign }}{{ asl_amp }}mt=8
+{%- else -%}
+{{ site.app_store_url }}
+{%- endif -%}
