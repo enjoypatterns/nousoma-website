@@ -39,7 +39,7 @@ Not much, going by [a 2021 trial](https://doi.org/10.1016/j.sleh.2021.03.005). R
 
 Across everyone, there was no difference between the three groups. In a closer look at the people who usually slept more than 6.8 hours a night, those with no phone slept best, waking less than the ones using Night Shift.
 
-Night Shift is in **Settings › Display & Brightness › Night Shift**. Use it if you like the warmer screen, but don't count on it to fix your sleep.
+Night Shift is in **Settings › Display & Brightness › Night Shift**. Use it if you like the warmer screen, but don't count on it to fix your sleep.{% include post-link.html slug="does-grayscale-reduce-screen-time" prefix=" The same goes for " text="turning your screen grey" suffix=", though that may save you some time." %}
 
 ## Is it the light, or the time you lose?
 
