@@ -66,7 +66,7 @@ An alarm gets you to the routine. An app lock keeps your feeds waiting until you
 
 ## If five minutes is too much
 
-Start with one task. An alarm in Nousoma can run a single task, such as 10 squats, and you can build up to a routine once getting up and doing it is a habit. Doing one small thing every morning is a better start than a long routine you give up on by Thursday.
+Start with one task. An alarm in Nousoma can run a single task, such as 10 squats, and you can build up to a routine once getting up and doing it is a habit. Doing one small thing every morning is a better start than a long routine you give up on by Thursday.{% include post-link.html slug="how-long-does-it-take-to-form-a-habit" prefix=" Expect it to take a while: " text="how long it takes to form a habit" suffix=" varies a lot, but two months is typical." %}
 
 <div class="callout"><p>Stop if anything hurts, and go gently if you're new to exercise or coming back from an injury. If you have a health condition, check with a doctor first. If slow breathing makes you light-headed, breathe normally.</p></div>
 

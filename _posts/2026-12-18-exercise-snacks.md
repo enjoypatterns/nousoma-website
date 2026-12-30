@@ -56,7 +56,7 @@ That's a link, not proof of cause. People who are already healthier may also be 
 
 ## How to fit exercise snacks into your day
 
-Tie each one to something you already do, so you don't have to remember it.
+Tie each one to something you already do, so you don't have to remember it.{% include post-link.html slug="how-long-does-it-take-to-form-a-habit" prefix=" A fixed moment also helps it " text="become a habit" suffix="." %}
 
 - **Stairs:** take them fast whenever you meet them.
 - **Waiting:** squats while the kettle boils.
