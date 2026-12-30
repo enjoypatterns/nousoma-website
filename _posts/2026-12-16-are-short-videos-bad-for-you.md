@@ -68,7 +68,7 @@ So whether you can stop when you want to may tell you more than the number of mi
 - **Do the thing first.** If you picked up your phone to set a timer or answer a message, finish that before you open a feed.
 - **Keep feeds out of the late evening,** when the extra screen time piles up. In Nousoma, [an app lock]({{ '/app-blocker/' | relative_url }}) can run during set hours, such as from 10 pm.
 - **Put a small step in the way.** Our guide to [stopping doomscrolling on iPhone]({{ site.baseurl }}{% post_url 2026-12-12-how-to-stop-doomscrolling-on-iphone %}) covers Screen Time limits and unlocking apps with a short task.
-- **Swap some clips for something with an ending,** like a [short read with a quiz]({{ '/brain-training/' | relative_url }}) or a long video you picked yourself.
+- **Swap some clips for something with an ending,** like a [short read with a quiz]({{ '/brain-training/' | relative_url }}) or a long video you picked yourself.{% include post-link.html slug="how-to-remember-what-you-read" prefix=" Here's " text="how to remember what you read" suffix=" afterwards." %}
 
 Cutting back on the whole phone can help too. In a [2025 trial](https://doi.org/10.1186/s12916-025-03944-z), students asked to keep to two hours a day or less for three weeks reported less stress, fewer depressive symptoms and better sleep than a group who carried on as normal. Once the three weeks were over, their screen time climbed back up, so pick a limit you can live with.
 
