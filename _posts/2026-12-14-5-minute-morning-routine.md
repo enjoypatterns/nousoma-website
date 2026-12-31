@@ -31,7 +31,7 @@ This 5-minute morning routine gives those minutes a different job. It needs no e
 ## The 5-minute morning routine, step by step
 
 1. **10 push-ups (about 30 seconds).** If ten full push-ups are too many, do them with your knees down or with your hands on the edge of a bed or kitchen counter.
-2. **15 squats (about 45 seconds).** Feet shoulder-width apart, sit back as if onto a chair, and stand up again. Go only as low as feels comfortable.
+2. **15 squats (about 45 seconds).** Feet shoulder-width apart, sit back as if onto a chair, and stand up again. Go only as low as feels comfortable.{% include post-link.html slug="how-many-squats-a-day" prefix=" When 15 gets easy, here's " text="when to do more squats" suffix="." %}
 3. **10 mental-math problems (about 2 minutes).** Add or multiply in your head: 47 + 38, 9 × 7, 120 − 64. Make up your own, or read them off a page you keep by the bed.
 4. **One minute of slow breathing.** Breathe in through your nose, take a short second sip of air, then breathe out slowly through your mouth. That's *cyclic sighing*, which did well in a month-long trial we wrote about in [breathing exercises with evidence behind them]({{ site.baseurl }}{% post_url 2026-12-11-breathing-exercises-with-evidence %}).
 

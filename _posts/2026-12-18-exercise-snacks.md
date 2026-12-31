@@ -59,7 +59,7 @@ That's a link, not proof of cause. People who are already healthier may also be 
 Tie each one to something you already do, so you don't have to remember it.{% include post-link.html slug="how-long-does-it-take-to-form-a-habit" prefix=" A fixed moment also helps it " text="become a habit" suffix="." %}
 
 - **Stairs:** take them fast whenever you meet them.
-- **Waiting:** squats while the kettle boils.
+- **Waiting:** squats while the kettle boils.{% include post-link.html slug="how-many-squats-a-day" prefix=" Not sure " text="how many squats a day" suffix=" to aim for? Ten slow ones is a good start." %}
 - **After a meeting:** a minute of jumping jacks or high knees, or a fast walk round the block.
 - **Before you open a feed.**
 
