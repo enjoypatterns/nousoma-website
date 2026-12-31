@@ -75,7 +75,7 @@ Pick a pattern and follow the circle: it grows as you breathe in, holds, and shr
 
 <div class="callout"><p>Breathing exercises aren't a treatment for anxiety, panic attacks or any medical condition. If you feel light-headed, stop and breathe normally. If you're struggling, please talk to a doctor.</p></div>
 
-More on the calm side of the app, including the focus timer and journal, is on the [breathing and focus page]({{ '/breathing-and-focus/' | relative_url }}).
+More on the calm side of the app, including the focus timer and journal, is on the [breathing and focus page]({{ '/breathing-and-focus/' | relative_url }}).{% include post-link.html slug="what-is-the-pomodoro-technique" prefix=" A couple of minutes of slow breathing also fits well into the breaks of the " text="Pomodoro Technique" suffix="." %}
 
 ## Sources
 
