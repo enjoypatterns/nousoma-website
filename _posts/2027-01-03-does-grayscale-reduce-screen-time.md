@@ -70,6 +70,6 @@ The Shortcuts app can do it for you, so your feeds are grey and your photos aren
 
 ## What to add to it
 
-Grayscale works once you're already in the app, so pair it with something that works before. Turning off notifications was one of the changes people in the Canadian study were most likely to keep up, and our guide to [stopping doomscrolling on iPhone]({{ site.baseurl }}{% post_url 2026-12-12-how-to-stop-doomscrolling-on-iphone %}) has more to choose from.
+Grayscale works once you're already in the app, so pair it with something that works before. Turning off notifications was one of the changes people in the Canadian study were most likely to keep up{% include post-link.html slug="does-turning-off-notifications-reduce-screen-time" prefix=" (though " text="silence alone may not cut your screen time" suffix=")" %}, and our guide to [stopping doomscrolling on iPhone]({{ site.baseurl }}{% post_url 2026-12-12-how-to-stop-doomscrolling-on-iphone %}) has more to choose from.
 
 For the apps you open without thinking, a [Nousoma app lock]({{ '/app-blocker/' | relative_url }}) asks for a short task first, such as ten squats or five mental-math problems. If it's mostly late-night scrolling, [putting the phone away before bed]({{ site.baseurl }}{% post_url 2026-12-20-phone-before-bed %}) may do more for your sleep than turning it grey.
